@@ -1,3 +1,4 @@
+import os
 import time
 from telethon import TelegramClient
 from telethon.tl import functions, types
@@ -5,8 +6,8 @@ from telethon.tl.functions.channels import GetParticipantRequest
 from telethon.tl.types import ChannelParticipantCreator
 
 # Suas credenciais do Telegram
-API_ID = "28196030"
-API_HASH = "db0ec388f4ff19cbb5ce0ce06e117566"
+API_ID = int(os.environ.get("API_ID", "0"))
+API_HASH = os.environ.get("API_HASH", "")
 
 client = TelegramClient('sessao_userbot', API_ID, API_HASH)
 
