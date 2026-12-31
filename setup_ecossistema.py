@@ -7,8 +7,8 @@ from nacl import encoding, public
 print("=== CONFIGURAÇÃO DO ECOSSISTEMA YGGDRASIL ANIMES VIP ===")
 
 # Token do Telegraph já embutido
-TELEGRAPH_TOKEN = "1728a95864f11a6f0eeb66046f2ed0c2d70e3f412f7de2a26b48dc169412"
-BOT_TOKEN = "7652023850:AAFg09BA7-Detoauqk3GOR2_w2_hMWkvVc0"
+TELEGRAPH_TOKEN = os.environ.get("TELEGRAPH_TOKEN", "")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
 GROUP_ID = "-1004388024164"
 BOT_TARGET = "Quinellaadm_bot"
 REPO_NAME = "yggdrasil-animes-vip"
