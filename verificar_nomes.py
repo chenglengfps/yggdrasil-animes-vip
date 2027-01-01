@@ -20,6 +20,8 @@ import os
 import re
 import time
 import unicodedata
+import difflib
+import urllib.error
 import urllib.request
 
 CATALOGO = "catalogo_memoria.json"
@@ -43,7 +45,9 @@ def normalizar(texto):
 
 def variantes(nome):
     """Formas de buscar: nome inteiro, antes do parenteses, partes do '/'."""
-    limpo = re.sub(r"\b(dublado|legendado)\b", "", nome, flags=re.I).strip(" -")
+    limpo = re.sub(r"\b(dublado|legendado|dub|leg)\b", "", nome, flags=re.I)
+    limpo = re.sub(r"\(\s*(dub|leg|dublado|legendado)\s*\)", "", limpo, flags=re.I)
+    limpo = re.sub(r"\b(19|20)\d{2}\b", "", limpo).strip(" -")
     partes = [limpo]
     sem_parenteses = re.sub(r"\([^)]*\)", "", limpo).strip()
     if sem_parenteses and sem_parenteses != limpo:
@@ -52,6 +56,8 @@ def variantes(nome):
         parte = re.sub(r"\([^)]*\)", "", parte).strip()
         if parte and parte not in partes:
             partes.append(parte)
+    if ":" in limpo:
+        partes.append(limpo.split(":")[0].strip())
     dentro = re.findall(r"\(([^)]*)\)", limpo)
     partes.extend(d.strip() for d in dentro if d.strip())
     return partes
@@ -63,16 +69,25 @@ def buscar_anilist(termo):
         data=json.dumps({"query": QUERY, "variables": {"s": termo}}).encode(),
         headers={"Content-Type": "application/json", "User-Agent": "yggdrasil-catalogo/1.0"},
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        dados = json.loads(resp.read())
-    return (dados.get("data") or {}).get("Media")
+    for tentativa in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                dados = json.loads(resp.read())
+            return (dados.get("data") or {}).get("Media")
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and tentativa < 2:
+                time.sleep(5 * (tentativa + 1))
+                continue
+            raise
 
 
 def verificar(nome):
+    erros = 0
     for termo in variantes(nome):
         try:
             media = buscar_anilist(termo)
         except Exception:
+            erros += 1
             time.sleep(2)
             continue
         time.sleep(0.7)  # respeita o limite da AniList
@@ -82,9 +97,17 @@ def verificar(nome):
         conhecidos = [titulos.get("romaji"), titulos.get("english"),
                       titulos.get("native")] + (media.get("synonyms") or [])
         alvo = {normalizar(v) for v in variantes(nome)}
-        if alvo & {normalizar(c) for c in conhecidos if c}:
+        conhecidos_norm = {normalizar(c) for c in conhecidos if c}
+        if alvo & conhecidos_norm:
             return {"status": "ok", "titulos": titulos}
-        return {"status": "sugestao", "titulos": titulos}
+        semelhanca = max(
+            (difflib.SequenceMatcher(None, a, c).ratio() for a in alvo for c in conhecidos_norm),
+            default=0,
+        )
+        if semelhanca >= 0.55:
+            return {"status": "sugestao", "titulos": titulos}
+    if erros:
+        return {"status": "erro", "titulos": {}}
     return {"status": "nao_encontrado", "titulos": {}}
 
 
