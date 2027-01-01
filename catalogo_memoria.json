@@ -45,7 +45,15 @@
     "id": 8,
     "nome": "Berserk Ougon Jidai-hen - Memorial Edition Dublado",
     "link_bot": "https://t.me/Quinellaadm_bot?start=berserk_ougon_jidai_hen_memorial_edition_dublado",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Berserk: Ougon Jidai-hen - MEMORIAL EDITION",
+        "english": "Berserk: The Golden Age Arc - Memorial Edition",
+        "native": "ベルセルク 黄金時代篇 MEMORIAL EDITION"
+      }
+    }
   },
   "9": {
     "id": 9,
@@ -141,13 +149,25 @@
     "id": 24,
     "nome": "Aatashin'chi - Histórias Malucas de Japão",
     "link_bot": "https://t.me/Quinellaadm_bot?start=aatashin_chi_hist_rias_malucas_de_jap_o",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "25": {
     "id": 25,
     "nome": "Akudama Drive",
     "link_bot": "https://t.me/Quinellaadm_bot?start=akudama_drive",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Akudama Drive",
+        "english": "Akudama Drive",
+        "native": "アクダマドライブ"
+      }
+    }
   },
   "26": {
     "id": 26,
@@ -189,13 +209,25 @@
     "id": 32,
     "nome": "Ashita no Nadja",
     "link_bot": "https://t.me/Quinellaadm_bot?start=ashita_no_nadja",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Ashita no Nadja",
+        "english": null,
+        "native": "明日のナージャ"
+      }
+    }
   },
   "33": {
     "id": 33,
     "nome": "Baki: O Campeão",
     "link_bot": "https://t.me/Quinellaadm_bot?start=baki_o_campe_o",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "34": {
     "id": 34,
@@ -237,7 +269,15 @@
     "id": 40,
     "nome": "Anima Yell!",
     "link_bot": "https://t.me/Quinellaadm_bot?start=anima_yell",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Anima Yell!",
+        "english": null,
+        "native": "アニマエール！"
+      }
+    }
   },
   "41": {
     "id": 41,
@@ -357,13 +397,25 @@
     "id": 60,
     "nome": "Arcane",
     "link_bot": "https://t.me/Quinellaadm_bot?start=arcane",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "sugestao",
+      "titulos": {
+        "romaji": "1999! Shenmi Xue Duice Bu",
+        "english": "1999! Occult Countermeasures Department",
+        "native": "1999！神秘学对策部"
+      }
+    }
   },
   "61": {
     "id": 61,
     "nome": "Beyblade dublado",
     "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_dublado",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "62": {
     "id": 62,
@@ -405,7 +457,15 @@
     "id": 68,
     "nome": "Barom One",
     "link_bot": "https://t.me/Quinellaadm_bot?start=barom_one",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Barom One",
+        "english": "Barom One",
+        "native": "バロムワン"
+      }
+    }
   },
   "69": {
     "id": 69,
@@ -423,7 +483,11 @@
     "id": 71,
     "nome": "Akashic Records of Bastard Magical Instructor",
     "link_bot": "https://t.me/Quinellaadm_bot?start=akashic_records_of_bastard_magical_instructor",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "72": {
     "id": 72,
@@ -579,7 +643,15 @@
     "id": 97,
     "nome": "Another",
     "link_bot": "https://t.me/Quinellaadm_bot?start=another",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Another",
+        "english": "Another",
+        "native": "アナザー"
+      }
+    }
   },
   "98": {
     "id": 98,
@@ -699,7 +771,11 @@
     "id": 117,
     "nome": "Berserk: O Arco da Era de Ouro",
     "link_bot": "https://t.me/Quinellaadm_bot?start=berserk_o_arco_da_era_de_ouro",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "118": {
     "id": 118,
@@ -717,7 +793,15 @@
     "id": 120,
     "nome": "All Out!!",
     "link_bot": "https://t.me/Quinellaadm_bot?start=all_out",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "ALL OUT!!",
+        "english": "All Out!!",
+        "native": "ALL OUT!!"
+      }
+    }
   },
   "121": {
     "id": 121,
@@ -759,13 +843,25 @@
     "id": 127,
     "nome": "A.I.C.O. Incarnation",
     "link_bot": "https://t.me/Quinellaadm_bot?start=a_i_c_o_incarnation",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "A.I.C.O. -Incarnation-",
+        "english": "A.I.C.O. -Incarnation-",
+        "native": "A.I.C.O. -Incarnation-"
+      }
+    }
   },
   "128": {
     "id": 128,
     "nome": "A Lenda da Floresta / A Lenda de Aang - 2007",
     "link_bot": "https://t.me/Quinellaadm_bot?start=a_lenda_da_floresta_a_lenda_de_aang_2007",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "129": {
     "id": 129,
@@ -795,7 +891,15 @@
     "id": 133,
     "nome": "Attack on Titan",
     "link_bot": "https://t.me/Quinellaadm_bot?start=attack_on_titan",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Shingeki no Kyojin",
+        "english": "Attack on Titan",
+        "native": "進撃の巨人"
+      }
+    }
   },
   "134": {
     "id": 134,
@@ -867,7 +971,11 @@
     "id": 145,
     "nome": "Big Order",
     "link_bot": "https://t.me/Quinellaadm_bot?start=big_order",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "146": {
     "id": 146,
@@ -879,7 +987,11 @@
     "id": 147,
     "nome": "Black Bullet: 25 anos",
     "link_bot": "https://t.me/Quinellaadm_bot?start=black_bullet_25_anos",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "148": {
     "id": 148,
@@ -957,7 +1069,11 @@
     "id": 160,
     "nome": "As Aventuras de Jack Chan",
     "link_bot": "https://t.me/Quinellaadm_bot?start=as_aventuras_de_jack_chan",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "161": {
     "id": 161,
@@ -975,7 +1091,15 @@
     "id": 163,
     "nome": "Azur Lane",
     "link_bot": "https://t.me/Quinellaadm_bot?start=azur_lane",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Azur Lane",
+        "english": "AZUR LANE",
+        "native": "アズールレーン"
+      }
+    }
   },
   "164": {
     "id": 164,
@@ -987,7 +1111,11 @@
     "id": 165,
     "nome": "BEYBLADE - Metal Fusion 2009",
     "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_metal_fusion_2009",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "166": {
     "id": 166,
@@ -1071,13 +1199,25 @@
     "id": 23565,
     "nome": "Akame ga kill",
     "link_bot": "https://t.me/Quinellaadm_bot?start=akame_ga_kill",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Akame ga Kill!",
+        "english": "Akame ga Kill!",
+        "native": "アカメが斬る！"
+      }
+    }
   },
   "23566": {
     "id": 23566,
     "nome": "Ajin (Dub) 2016",
     "link_bot": "https://t.me/Quinellaadm_bot?start=ajin_dub_2016",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "23567": {
     "id": 23567,
@@ -1197,13 +1337,29 @@
     "id": 23587,
     "nome": "2.5-jigen no Ririsa / Ririsa, Uma Garota em 2.5D",
     "link_bot": "https://t.me/Quinellaadm_bot?start=2_5_jigen_no_ririsa_ririsa_uma_garota_em_2_5d",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "sugestao",
+      "titulos": {
+        "romaji": "2.5-jigen no Ririsa 2nd Season",
+        "english": null,
+        "native": "2.5次元の誘惑 第2期"
+      }
+    }
   },
   "23588": {
     "id": 23588,
     "nome": "Arifureta Sekai Saikyou",
     "link_bot": "https://t.me/Quinellaadm_bot?start=arifureta_sekai_saikyou",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "sugestao",
+      "titulos": {
+        "romaji": "Arifureta Shokugyou de Sekai Saikyou",
+        "english": "Arifureta: From Commonplace to World's Strongest",
+        "native": "ありふれた職業で世界最強"
+      }
+    }
   },
   "23589": {
     "id": 23589,
@@ -1299,7 +1455,11 @@
     "id": 23624,
     "nome": "Big Mouth",
     "link_bot": "https://t.me/Quinellaadm_bot?start=big_mouth",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "23627": {
     "id": 23627,
@@ -1353,7 +1513,11 @@
     "id": 23652,
     "nome": "A Lenda de Vox Machina - 2022",
     "link_bot": "https://t.me/Quinellaadm_bot?start=a_lenda_de_vox_machina_2022",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "23653": {
     "id": 23653,
@@ -1377,7 +1541,15 @@
     "id": 23656,
     "nome": "A3! Season Spring & Summer",
     "link_bot": "https://t.me/Quinellaadm_bot?start=a3_season_spring_summer",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "A3! SEASON SPRING ＆ SUMMER",
+        "english": "A3! Season Spring & Summer",
+        "native": "A3! SEASON SPRING ＆ SUMMER"
+      }
+    }
   },
   "23658": {
     "id": 23658,
@@ -1413,7 +1585,11 @@
     "id": 23677,
     "nome": "Black butler",
     "link_bot": "https://t.me/Quinellaadm_bot?start=black_butler",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "nao_encontrado",
+      "titulos": {}
+    }
   },
   "23679": {
     "id": 23679,
@@ -1497,7 +1673,15 @@
     "id": 23722,
     "nome": "Bakumatsu Rock / Samurai Jam Bakumatsu Rock",
     "link_bot": "https://t.me/Quinellaadm_bot?start=bakumatsu_rock_samurai_jam_bakumatsu_rock",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Bakumatsu Rock",
+        "english": "Samurai Jam-Bakumatsu Rock",
+        "native": "幕末Rock"
+      }
+    }
   },
   "23723": {
     "id": 23723,
