@@ -124,7 +124,8 @@ async def main():
 
         # Catalogo reconstruido dos topicos atuais: quantidade e nome
         # de todos, sem editar nome nenhum. Aviso so para id novo.
-        memoria_antiga = memoria
+        memoria_antiga = {k: v for k, v in memoria.items() if not k.startswith("_")}
+        paginas_antigas = memoria.get("_paginas", [])
         memoria = {}
         ignorados = 0
         for topic in todos_topicos:
@@ -154,15 +155,58 @@ async def main():
             with open(JSON_FILE, "w", encoding="utf-8") as f:
                 json.dump(memoria, f, ensure_ascii=False, indent=2)
 
-            html = f"<h3>Yggdrasil Animes VIP - Catálogo Oficial</h3><p>📊 Total de animes disponíveis: {len(memoria)}</p><p>Clique no título para acessar via bot:</p><hr><ul>"
-            for a in sorted(memoria.values(), key=lambda x: x["nome"].lower()):
-                html += f'<li><a href="{a["link_bot"]}">{a["nome"]}</a></li>'
-            html += "</ul>"
-
+            itens = sorted(memoria.values(), key=lambda x: x["nome"].lower())
+            def montar(parte, total_partes, links_partes=""):
+                h = (f"<h3>Yggdrasil Animes VIP - Catálogo Oficial</h3>"
+                     f"<p>📊 Total de animes disponíveis: {len(itens)}</p>"
+                     f"<p>Clique no título para acessar via bot:</p>{links_partes}<hr><ul>")
+                for a in parte:
+                    h += f'<li><a href="{a["link_bot"]}">{a["nome"]}</a></li>'
+                return h + "</ul>"
+            # Divide em partes que cabem no limite do Telegraph.
+            partes, atual, tamanho = [], [], 0
+            for a in itens:
+                linha = len(a["nome"]) + len(a["link_bot"]) + 30
+                if atual and tamanho + linha > 28000:
+                    partes.append(atual); atual, tamanho = [], 0
+                atual.append(a); tamanho += linha
+            if atual:
+                partes.append(atual)
             t = Telegraph(access_token=TELEGRAPH_TOKEN)
-            t.edit_page(path=PATH_PAGINA, title="Lista de Animes", html_content=html, author_name="Yggdrasil VIP")
+            caminhos = [PATH_PAGINA]
+            for i, parte in enumerate(partes[1:], 2):
+                html_parte = montar(parte, len(partes))
+                if i - 2 < len(paginas_antigas):
+                    caminho = paginas_antigas[i - 2]
+                    t.edit_page(path=caminho, title=f"Lista de Animes - Parte {i}",
+                                html_content=html_parte, author_name="Yggdrasil VIP")
+                else:
+                    criada = t.create_page(title=f"Lista de Animes - Parte {i}",
+                                           html_content=html_parte, author_name="Yggdrasil VIP")
+                    caminho = criada["path"]
+                caminhos.append(caminho)
+            links = ""
+            if len(partes) > 1:
+                links = "<p>" + " | ".join(
+                    f'<a href="https://telegra.ph/{c}">Parte {i}</a>'
+                    for i, c in enumerate(caminhos, 1)) + "</p>"
+                # Reescreve as partes extras ja com os links de navegacao.
+                for i, parte in enumerate(partes[1:], 2):
+                    t.edit_page(path=caminhos[i - 1], title=f"Lista de Animes - Parte {i}",
+                                html_content=montar(parte, len(partes), links),
+                                author_name="Yggdrasil VIP")
+            t.edit_page(path=PATH_PAGINA, title="Lista de Animes",
+                        html_content=montar(partes[0], len(partes), links),
+                        author_name="Yggdrasil VIP")
+            memoria["_paginas"] = caminhos[1:]
+            with open(JSON_FILE, "w", encoding="utf-8") as f:
+                json.dump(memoria, f, ensure_ascii=False, indent=2)
+            print(f"Telegraph: {len(partes)} parte(s): {caminhos}")
             print("🎉 Telegraph atualizado!")
 
+            if len(novos_animes) > 20:
+                print(f"Reconstrucao do catalogo: {len(novos_animes)} titulos, sem aviso em massa.")
+                novos_animes = []
             if len(novos_animes) > 5:
                 # Muitos de uma vez (ex.: retorno apos pausa): um aviso so,
                 # para nao inundar o grupo com dezenas de mensagens.
