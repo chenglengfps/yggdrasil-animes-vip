@@ -17,7 +17,17 @@ API_HASH = os.getenv("API_HASH", "")
 PYROGRAM_SESSION = os.getenv("PYROGRAM_SESSION") or os.getenv("SESSION_STRING", "")
 TELEGRAPH_TOKEN = os.getenv("TELEGRAPH_TOKEN", "")
 CHAT_ID_RAW = os.getenv("CHAT_ID", "0")
-CHAT_ID = int(CHAT_ID_RAW) if CHAT_ID_RAW.lstrip('-').isdigit() else 0
+def _normalizar_chat_id(raw):
+    # Supergroupo no Pyrogram precisa do prefixo -100. Se o Secret foi
+    # salvo sem ele (positivo ou so com '-'), o get_chat da "Peer id invalid".
+    digitos = raw.strip().lstrip("-")
+    if not digitos.isdigit():
+        return 0
+    if digitos.startswith("100") and len(digitos) > 10:
+        return -int(digitos)
+    return -int("100" + digitos)
+
+CHAT_ID = _normalizar_chat_id(CHAT_ID_RAW)
 
 BOT_TARGET = "Quinellaadm_bot"
 PATH_PAGINA = "Lista-de-animes-09-16-4"
@@ -56,7 +66,18 @@ async def main():
     app = Client("ygg_userbot", api_id=API_ID, api_hash=API_HASH, session_string=PYROGRAM_SESSION, in_memory=True)
 
     async with app:
-        chat_obj = await app.get_chat(CHAT_ID)
+        try:
+            chat_obj = await app.get_chat(CHAT_ID)
+        except Exception:
+            # Sessao nova ainda nao conhece o grupo: procura nos dialogos.
+            chat_obj = None
+            async for dialog in app.get_dialogs():
+                if str(abs(dialog.chat.id)).endswith(str(abs(CHAT_ID))[3:]):
+                    chat_obj = dialog.chat
+                    break
+            if chat_obj is None:
+                raise
+        print(f"Grupo encontrado: {chat_obj.title}")
         peer = await app.resolve_peer(chat_obj.id)
         
         offset_date = 0
