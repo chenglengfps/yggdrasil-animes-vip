@@ -149,7 +149,7 @@ async def main():
                 novos_animes.append(item)
         print(f"Topicos ignorados (geral/chat/regras): {ignorados} | Catalogo: {len(memoria)} titulos")
 
-        if novos_animes or len(memoria) != len(memoria_antiga):
+        if novos_animes or memoria != memoria_antiga:
             print(f"✨ {len(novos_animes)} novo(s) anime(s) encontrado(s)!")
 
             with open(JSON_FILE, "w", encoding="utf-8") as f:
