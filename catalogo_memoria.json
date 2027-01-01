@@ -95,7 +95,15 @@
     "id": 15,
     "nome": "Black clover",
     "link_bot": "https://t.me/Quinellaadm_bot?start=black_clover",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Black Clover",
+        "english": "Black Clover",
+        "native": "ブラッククローバー"
+      }
+    }
   },
   "16": {
     "id": 16,
@@ -191,7 +199,15 @@
     "id": 29,
     "nome": "Claymore Dublado",
     "link_bot": "https://t.me/Quinellaadm_bot?start=claymore_dublado",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "CLAYMORE",
+        "english": "Claymore",
+        "native": "CLAYMORE"
+      }
+    }
   },
   "30": {
     "id": 30,
@@ -249,7 +265,15 @@
     "id": 36,
     "nome": "Black Lagoon",
     "link_bot": "https://t.me/Quinellaadm_bot?start=black_lagoon",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "BLACK LAGOON",
+        "english": "Black Lagoon",
+        "native": "BLACK LAGOON"
+      }
+    }
   },
   "37": {
     "id": 37,
@@ -287,7 +311,15 @@
     "id": 41,
     "nome": "Dear Boys",
     "link_bot": "https://t.me/Quinellaadm_bot?start=dear_boys",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "DEAR BOYS",
+        "english": "Hoop Days",
+        "native": "ディア・ボーイズ"
+      }
+    }
   },
   "42": {
     "id": 42,
@@ -299,13 +331,25 @@
     "id": 43,
     "nome": "Comando das criaturas",
     "link_bot": "https://t.me/Quinellaadm_bot?start=comando_das_criaturas",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "erro",
+      "titulos": {}
+    }
   },
   "44": {
     "id": 44,
     "nome": "Caligula",
     "link_bot": "https://t.me/Quinellaadm_bot?start=caligula",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Caligula",
+        "english": null,
+        "native": "カリギュラ"
+      }
+    }
   },
   "45": {
     "id": 45,
@@ -341,7 +385,11 @@
     "id": 50,
     "nome": "Dead Fantasy 2007",
     "link_bot": "https://t.me/Quinellaadm_bot?start=dead_fantasy_2007",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "erro",
+      "titulos": {}
+    }
   },
   "51": {
     "id": 51,
@@ -421,7 +469,15 @@
     "id": 62,
     "nome": "Captain Tsubasa",
     "link_bot": "https://t.me/Quinellaadm_bot?start=captain_tsubasa",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Captain Tsubasa",
+        "english": null,
+        "native": "キャプテン翼"
+      }
+    }
   },
   "63": {
     "id": 63,
@@ -451,7 +507,11 @@
     "id": 67,
     "nome": "Death Note - Série 2006",
     "link_bot": "https://t.me/Quinellaadm_bot?start=death_note_s_rie_2006",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "erro",
+      "titulos": {}
+    }
   },
   "68": {
     "id": 68,
@@ -535,7 +595,15 @@
     "id": 79,
     "nome": "Boruto: Naruto next Generations",
     "link_bot": "https://t.me/Quinellaadm_bot?start=boruto_naruto_next_generations",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "BORUTO: NARUTO NEXT GENERATIONS",
+        "english": "Boruto: Naruto Next Generations",
+        "native": "BORUTO-ボルト- NARUTO NEXT GENERATIONS"
+      }
+    }
   },
   "80": {
     "id": 80,
@@ -553,19 +621,39 @@
     "id": 82,
     "nome": "Dan Da Dan",
     "link_bot": "https://t.me/Quinellaadm_bot?start=dan_da_dan",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Dandadan",
+        "english": "DAN DA DAN",
+        "native": "ダンダダン"
+      }
+    }
   },
   "83": {
     "id": 83,
     "nome": "Daemons of the Shadow Realm / Yomi no Tsugai",
     "link_bot": "https://t.me/Quinellaadm_bot?start=daemons_of_the_shadow_realm_yomi_no_tsugai",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Yomi no Tsugai",
+        "english": "Daemons of the Shadow Realm",
+        "native": "黄泉のツガイ"
+      }
+    }
   },
   "84": {
     "id": 84,
     "nome": "Cuphead a Série",
     "link_bot": "https://t.me/Quinellaadm_bot?start=cuphead_a_s_rie",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "erro",
+      "titulos": {}
+    }
   },
   "85": {
     "id": 85,
@@ -583,7 +671,15 @@
     "id": 87,
     "nome": "DANDADAN",
     "link_bot": "https://t.me/Quinellaadm_bot?start=dandadan",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Dandadan",
+        "english": "DAN DA DAN",
+        "native": "ダンダダン"
+      }
+    }
   },
   "88": {
     "id": 88,
@@ -625,7 +721,15 @@
     "id": 94,
     "nome": "BLACK TORCH",
     "link_bot": "https://t.me/Quinellaadm_bot?start=black_torch",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "BLACK TORCH",
+        "english": "BLACK TORCH",
+        "native": "BLACK TORCH"
+      }
+    }
   },
   "95": {
     "id": 95,
@@ -663,7 +767,15 @@
     "id": 99,
     "nome": "Busamen Gachi Fighter / Uglymug, Epicfighter",
     "link_bot": "https://t.me/Quinellaadm_bot?start=busamen_gachi_fighter_uglymug_epicfighter",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Busamen Gachi Fighter",
+        "english": "Uglymug, Epicfighter",
+        "native": "ブサメンガチファイター"
+      }
+    }
   },
   "100": {
     "id": 100,
@@ -699,7 +811,11 @@
     "id": 105,
     "nome": "Death Note Duologia",
     "link_bot": "https://t.me/Quinellaadm_bot?start=death_note_duologia",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "erro",
+      "titulos": {}
+    }
   },
   "106": {
     "id": 106,
@@ -811,7 +927,15 @@
     "id": 121,
     "nome": "Daitoshokan no Hitsujikai (A Good Librarian Like a Good Shepherd)",
     "link_bot": "https://t.me/Quinellaadm_bot?start=daitoshokan_no_hitsujikai_a_good_librarian_like_a_good_shepherd",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Daitoshokan no Hitsujikai",
+        "english": "A Good Librarian Like a Good Shepherd",
+        "native": "大図書館の羊飼い"
+      }
+    }
   },
   "122": {
     "id": 122,
@@ -989,7 +1113,15 @@
     "id": 146,
     "nome": "Cowboy Bebop",
     "link_bot": "https://t.me/Quinellaadm_bot?start=cowboy_bebop",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Cowboy Bebop",
+        "english": "Cowboy Bebop",
+        "native": "カウボーイビバップ"
+      }
+    }
   },
   "147": {
     "id": 147,
@@ -1075,7 +1207,11 @@
     "id": 159,
     "nome": "Castlevania",
     "link_bot": "https://t.me/Quinellaadm_bot?start=castlevania",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "erro",
+      "titulos": {}
+    }
   },
   "160": {
     "id": 160,
@@ -1117,7 +1253,15 @@
     "id": 164,
     "nome": "Claymore",
     "link_bot": "https://t.me/Quinellaadm_bot?start=claymore",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "CLAYMORE",
+        "english": "Claymore",
+        "native": "CLAYMORE"
+      }
+    }
   },
   "165": {
     "id": 165,
@@ -1137,7 +1281,11 @@
     "id": 166,
     "nome": "BoJack Horseman",
     "link_bot": "https://t.me/Quinellaadm_bot?start=bojack_horseman",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "erro",
+      "titulos": {}
+    }
   },
   "167": {
     "id": 167,
@@ -1185,7 +1333,15 @@
     "id": 23558,
     "nome": "Chainsaw Man",
     "link_bot": "https://t.me/Quinellaadm_bot?start=chainsaw_man",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Chainsaw Man",
+        "english": "Chainsaw Man",
+        "native": "チェンソーマン"
+      }
+    }
   },
   "23559": {
     "id": 23559,
@@ -1197,7 +1353,15 @@
     "id": 23560,
     "nome": "Cyberpunk: Mercenários",
     "link_bot": "https://t.me/Quinellaadm_bot?start=cyberpunk_mercen_rios",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Cyberpunk: Edgerunners",
+        "english": "Cyberpunk: Edgerunners",
+        "native": "サイバーパンク エッジランナーズ"
+      }
+    }
   },
   "23561": {
     "id": 23561,
@@ -1403,7 +1567,15 @@
     "id": 23592,
     "nome": "Demon Lord Dante dublado",
     "link_bot": "https://t.me/Quinellaadm_bot?start=demon_lord_dante_dublado",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Maou Dante",
+        "english": "Demon Lord Dante",
+        "native": "魔王ダンテ"
+      }
+    }
   },
   "23593": {
     "id": 23593,
@@ -1415,7 +1587,15 @@
     "id": 23594,
     "nome": "Bleach",
     "link_bot": "https://t.me/Quinellaadm_bot?start=bleach",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "BLEACH",
+        "english": "Bleach",
+        "native": "BLEACH"
+      }
+    }
   },
   "23595": {
     "id": 23595,
@@ -1433,7 +1613,15 @@
     "id": 23597,
     "nome": "Brave 10 Dublado",
     "link_bot": "https://t.me/Quinellaadm_bot?start=brave_10_dublado",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Brave 10",
+        "english": null,
+        "native": "ブレイブ・テン"
+      }
+    }
   },
   "23598": {
     "id": 23598,
@@ -1445,7 +1633,15 @@
     "id": 23599,
     "nome": "Darling in the franxx",
     "link_bot": "https://t.me/Quinellaadm_bot?start=darling_in_the_franxx",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Darling in the Franxx",
+        "english": "DARLING in the FRANXX",
+        "native": "ダーリン・イン・ザ・フランキス"
+      }
+    }
   },
   "23606": {
     "id": 23606,
@@ -1489,7 +1685,15 @@
     "id": 23627,
     "nome": "Buttobi!! CPU",
     "link_bot": "https://t.me/Quinellaadm_bot?start=buttobi_cpu",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Buttobi!! CPU",
+        "english": "I Dream of Mimi",
+        "native": "ぶっとび!!CPU"
+      }
+    }
   },
   "23628": {
     "id": 23628,
@@ -1695,7 +1899,15 @@
     "id": 23721,
     "nome": "Cowboy Bebop (Dub)",
     "link_bot": "https://t.me/Quinellaadm_bot?start=cowboy_bebop_dub",
-    "link_direto": ""
+    "link_direto": "",
+    "verificacao": {
+      "status": "ok",
+      "titulos": {
+        "romaji": "Cowboy Bebop",
+        "english": "Cowboy Bebop",
+        "native": "カウボーイビバップ"
+      }
+    }
   },
   "23722": {
     "id": 23722,
