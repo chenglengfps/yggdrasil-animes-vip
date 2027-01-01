@@ -1,1302 +1,1028 @@
 {
-  "1": {
-    "id": 1,
-    "nome": "Meu Casamento Feliz",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=meu_casamento_feliz",
-    "link_direto": ""
-  },
-  "2": {
-    "id": 2,
-    "nome": "Super Campeões",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=super_campe_es",
-    "link_direto": ""
-  },
-  "3": {
-    "id": 3,
-    "nome": "Kekkai Sensen (Blood Blockade Battlefront)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=kekkai_sensen_blood_blockade_battlefront",
-    "link_direto": ""
-  },
-  "4": {
-    "id": 4,
-    "nome": "Noragami",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=noragami",
-    "link_direto": ""
-  },
-  "5": {
-    "id": 5,
-    "nome": "Wonder Egg Priority",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=wonder_egg_priority",
-    "link_direto": ""
-  },
-  "6": {
-    "id": 6,
-    "nome": "Teekyuu / Teekyu",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=teekyuu_teekyu",
-    "link_direto": ""
-  },
-  "7": {
-    "id": 7,
-    "nome": "Dragon Raja -The Blazing Dawn- Long Zu (Raça dos Dragões)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_raja_the_blazing_dawn_long_zu_ra_a_dos_drag_es",
-    "link_direto": ""
-  },
-  "8": {
-    "id": 8,
-    "nome": "Berserk Ougon Jidai-hen - Memorial Edition Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=berserk_ougon_jidai_hen_memorial_edition_dublado",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Berserk: Ougon Jidai-hen - MEMORIAL EDITION",
-        "english": "Berserk: The Golden Age Arc - Memorial Edition",
-        "native": "ベルセルク 黄金時代篇 MEMORIAL EDITION"
-      }
-    }
-  },
-  "9": {
-    "id": 9,
-    "nome": "Yu Yu Hakusho",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=yu_yu_hakusho",
-    "link_direto": ""
-  },
-  "10": {
-    "id": 10,
-    "nome": "Futurama",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=futurama",
-    "link_direto": ""
-  },
-  "11": {
-    "id": 11,
-    "nome": "Godzilla: Singular Point",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=godzilla_singular_point",
-    "link_direto": ""
-  },
-  "12": {
-    "id": 12,
-    "nome": "Record of Ragnarok / Shuumatsu no Walküre",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=record_of_ragnarok_shuumatsu_no_walk_re",
-    "link_direto": ""
-  },
-  "13": {
-    "id": 13,
-    "nome": "Witch Hat Atelier",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=witch_hat_atelier",
-    "link_direto": ""
-  },
-  "14": {
-    "id": 14,
-    "nome": "SAKAMOTO DAYS",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=sakamoto_days",
-    "link_direto": ""
-  },
-  "15": {
-    "id": 15,
-    "nome": "Black clover",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=black_clover",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Black Clover",
-        "english": "Black Clover",
-        "native": "ブラッククローバー"
-      }
-    }
-  },
-  "16": {
-    "id": 16,
-    "nome": "Pet",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=pet",
-    "link_direto": ""
-  },
-  "17": {
-    "id": 17,
-    "nome": "Wakfu",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=wakfu",
-    "link_direto": ""
-  },
-  "18": {
-    "id": 18,
-    "nome": "Yubisaki to Renren/A Sign of Affection",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=yubisaki_to_renren_a_sign_of_affection",
-    "link_direto": ""
-  },
-  "19": {
-    "id": 19,
-    "nome": "Kimetsu no Yaiba Hashira Geiko-hen Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=kimetsu_no_yaiba_hashira_geiko_hen_dublado",
-    "link_direto": ""
-  },
-  "20": {
-    "id": 20,
-    "nome": "Futari Wa Precure! | 1ª Temporada | 2004-2005.",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=futari_wa_precure_1_temporada_2004_2005",
-    "link_direto": ""
-  },
-  "21": {
-    "id": 21,
-    "nome": "Natsume Yuujinchou Shichi",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=natsume_yuujinchou_shichi",
-    "link_direto": ""
-  },
-  "22": {
-    "id": 22,
-    "nome": "Star Wars - Histórias dos Jedi",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=star_wars_hist_rias_dos_jedi",
-    "link_direto": ""
-  },
-  "23": {
-    "id": 23,
-    "nome": "Sinbad no Bouken / Magi As Aventuras de Sinbad",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=sinbad_no_bouken_magi_as_aventuras_de_sinbad",
-    "link_direto": ""
-  },
-  "24": {
-    "id": 24,
-    "nome": "Aatashin'chi - Histórias Malucas de Japão",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=aatashin_chi_hist_rias_malucas_de_jap_o",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "25": {
-    "id": 25,
-    "nome": "Akudama Drive",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=akudama_drive",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Akudama Drive",
-        "english": "Akudama Drive",
-        "native": "アクダマドライブ"
-      }
-    }
-  },
-  "26": {
-    "id": 26,
-    "nome": "LEGO Star Wars: All-Stars Lego Star Wars: All-Stars",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_all_stars_lego_star_wars_all_stars",
-    "link_direto": ""
-  },
-  "27": {
-    "id": 27,
-    "nome": "Radian",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=radian",
-    "link_direto": ""
-  },
-  "28": {
-    "id": 28,
-    "nome": "I Parry Everything",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=i_parry_everything",
-    "link_direto": ""
-  },
-  "29": {
-    "id": 29,
-    "nome": "Claymore Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=claymore_dublado",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "CLAYMORE",
-        "english": "Claymore",
-        "native": "CLAYMORE"
-      }
-    }
-  },
-  "30": {
-    "id": 30,
-    "nome": "Shangri-La Frontier",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=shangri_la_frontier",
-    "link_direto": ""
-  },
-  "31": {
-    "id": 31,
-    "nome": "Monster",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=monster",
-    "link_direto": ""
-  },
-  "32": {
-    "id": 32,
-    "nome": "Ashita no Nadja",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=ashita_no_nadja",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Ashita no Nadja",
-        "english": null,
-        "native": "明日のナージャ"
-      }
-    }
-  },
-  "33": {
-    "id": 33,
-    "nome": "Baki: O Campeão",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=baki_o_campe_o",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Baki",
-        "english": "BAKI",
-        "native": "バキ"
-      }
-    }
-  },
-  "34": {
-    "id": 34,
-    "nome": "Shironeko Project: Zero Chronicle",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=shironeko_project_zero_chronicle",
-    "link_direto": ""
-  },
-  "35": {
-    "id": 35,
-    "nome": "The Misfit of Demon King Academy",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=the_misfit_of_demon_king_academy",
-    "link_direto": ""
-  },
-  "36": {
-    "id": 36,
-    "nome": "Black Lagoon",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=black_lagoon",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "BLACK LAGOON",
-        "english": "Black Lagoon",
-        "native": "BLACK LAGOON"
-      }
-    }
-  },
-  "37": {
-    "id": 37,
-    "nome": "Dragon Age: Absolvição",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_age_absolvi_o",
-    "link_direto": ""
-  },
-  "38": {
-    "id": 38,
-    "nome": "Lego Ninjago: Mestres do Spinjitzu 2011",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_ninjago_mestres_do_spinjitzu_2011",
-    "link_direto": ""
-  },
-  "39": {
-    "id": 39,
-    "nome": "KANAN-SAMA WA AKUMADE CHOROI",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=kanan_sama_wa_akumade_choroi",
-    "link_direto": ""
-  },
-  "40": {
-    "id": 40,
-    "nome": "Anima Yell!",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=anima_yell",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Anima Yell!",
-        "english": null,
-        "native": "アニマエール！"
-      }
-    }
-  },
-  "41": {
-    "id": 41,
-    "nome": "Dear Boys",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dear_boys",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "DEAR BOYS",
-        "english": "Hoop Days",
-        "native": "ディア・ボーイズ"
-      }
-    }
-  },
-  "42": {
-    "id": 42,
-    "nome": "Tokyo Revengers (L)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_revengers_l",
-    "link_direto": ""
-  },
-  "43": {
-    "id": 43,
-    "nome": "Comando das criaturas",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=comando_das_criaturas",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "44": {
-    "id": 44,
-    "nome": "Caligula",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=caligula",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Caligula",
-        "english": null,
-        "native": "カリギュラ"
-      }
-    }
-  },
-  "45": {
-    "id": 45,
-    "nome": "Medabots",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=medabots",
-    "link_direto": ""
-  },
-  "46": {
-    "id": 46,
-    "nome": "Gankutsuou: O Conde de Monte Cristo",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=gankutsuou_o_conde_de_monte_cristo",
-    "link_direto": ""
-  },
-  "47": {
-    "id": 47,
-    "nome": "Haikyuu",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=haikyuu",
-    "link_direto": ""
-  },
-  "48": {
-    "id": 48,
-    "nome": "Junji Ito Collection",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=junji_ito_collection",
-    "link_direto": ""
-  },
-  "49": {
-    "id": 49,
-    "nome": "Fate/Apocrypha || Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_apocrypha_dublado",
-    "link_direto": ""
-  },
-  "50": {
-    "id": 50,
-    "nome": "Dead Fantasy 2007",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dead_fantasy_2007",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "51": {
-    "id": 51,
-    "nome": "Vixen Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=vixen_dublado",
-    "link_direto": ""
-  },
-  "52": {
-    "id": 52,
-    "nome": "Yumemiru Danshi",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=yumemiru_danshi",
-    "link_direto": ""
-  },
-  "53": {
-    "id": 53,
-    "nome": "Medabots (Dub) 1999",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=medabots_dub_1999",
-    "link_direto": ""
-  },
-  "54": {
-    "id": 54,
-    "nome": "Mashle Shinkakusha Kouho Senbatsu Shiken-hen Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=mashle_shinkakusha_kouho_senbatsu_shiken_hen_dublado",
-    "link_direto": ""
-  },
-  "55": {
-    "id": 55,
-    "nome": "Mashle: Magic and Muscles",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=mashle_magic_and_muscles",
-    "link_direto": ""
-  },
-  "56": {
-    "id": 56,
-    "nome": "No Game No Life",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=no_game_no_life",
-    "link_direto": ""
-  },
-  "57": {
-    "id": 57,
-    "nome": "Fate/EXTRA Last Encore - Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_extra_last_encore_dublado",
-    "link_direto": ""
-  },
-  "58": {
-    "id": 58,
-    "nome": "Vinland Saga Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=vinland_saga_dublado",
-    "link_direto": ""
-  },
-  "59": {
-    "id": 59,
-    "nome": "Youjo senki",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=youjo_senki",
-    "link_direto": ""
-  },
-  "60": {
-    "id": 60,
-    "nome": "Arcane",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=arcane",
-    "link_direto": "",
-    "verificacao": {
-      "status": "nao_encontrado",
-      "titulos": {}
-    }
-  },
-  "61": {
-    "id": 61,
-    "nome": "Beyblade dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_dublado",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "62": {
-    "id": 62,
-    "nome": "Captain Tsubasa",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=captain_tsubasa",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Captain Tsubasa",
-        "english": null,
-        "native": "キャプテン翼"
-      }
-    }
-  },
-  "63": {
-    "id": 63,
-    "nome": "Dragon Ball Super Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_super_dublado",
-    "link_direto": ""
-  },
-  "64": {
-    "id": 64,
-    "nome": "One Punch Man",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=one_punch_man",
-    "link_direto": ""
-  },
-  "65": {
-    "id": 65,
-    "nome": "Mushoku Tensei",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=mushoku_tensei",
-    "link_direto": ""
-  },
-  "66": {
-    "id": 66,
-    "nome": "Kimi wa Meido-sama.",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=kimi_wa_meido_sama",
-    "link_direto": ""
-  },
-  "67": {
-    "id": 67,
-    "nome": "Death Note - Série 2006",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=death_note_s_rie_2006",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "68": {
-    "id": 68,
-    "nome": "Barom One",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=barom_one",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Barom One",
-        "english": "Barom One",
-        "native": "バロムワン"
-      }
-    }
-  },
-  "69": {
-    "id": 69,
-    "nome": "Solo Leveling",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=solo_leveling",
-    "link_direto": ""
-  },
-  "70": {
-    "id": 70,
-    "nome": "NOTÍCIAS",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=not_cias",
-    "link_direto": ""
-  },
-  "71": {
-    "id": 71,
-    "nome": "Akashic Records of Bastard Magical Instructor",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=akashic_records_of_bastard_magical_instructor",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "72": {
-    "id": 72,
-    "nome": "Hataraku Maou-sama",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=hataraku_maou_sama",
-    "link_direto": ""
-  },
-  "73": {
-    "id": 73,
-    "nome": "Percy Jackson/Princesa / Fera Princesa Fera",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=percy_jackson_princesa_fera_princesa_fera",
-    "link_direto": ""
-  },
-  "74": {
-    "id": 74,
-    "nome": "Dragon Ball Z",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_z",
-    "link_direto": ""
-  },
-  "75": {
-    "id": 75,
-    "nome": "One piece",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=one_piece",
-    "link_direto": ""
-  },
-  "76": {
-    "id": 76,
-    "nome": "Pokémon",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=pok_mon",
-    "link_direto": ""
-  },
-  "77": {
-    "id": 77,
-    "nome": "Solo Leveling (Ore dake Level Up na Ken)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=solo_leveling_ore_dake_level_up_na_ken",
-    "link_direto": ""
-  },
-  "78": {
-    "id": 78,
-    "nome": "Demon Slayer / Kimetsu no Yaiba",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=demon_slayer_kimetsu_no_yaiba",
-    "link_direto": ""
-  },
-  "79": {
-    "id": 79,
-    "nome": "Boruto: Naruto next Generations",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=boruto_naruto_next_generations",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "BORUTO: NARUTO NEXT GENERATIONS",
-        "english": "Boruto: Naruto Next Generations",
-        "native": "BORUTO-ボルト- NARUTO NEXT GENERATIONS"
-      }
-    }
-  },
-  "80": {
-    "id": 80,
-    "nome": "JoJo's Bizarre Adventure",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=jojo_s_bizarre_adventure",
-    "link_direto": ""
-  },
-  "81": {
-    "id": 81,
-    "nome": "Gakkougurashi",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=gakkougurashi",
-    "link_direto": ""
-  },
-  "82": {
-    "id": 82,
-    "nome": "Dan Da Dan",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dan_da_dan",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Dandadan",
-        "english": "DAN DA DAN",
-        "native": "ダンダダン"
-      }
-    }
-  },
-  "83": {
-    "id": 83,
-    "nome": "Daemons of the Shadow Realm / Yomi no Tsugai",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=daemons_of_the_shadow_realm_yomi_no_tsugai",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Yomi no Tsugai",
-        "english": "Daemons of the Shadow Realm",
-        "native": "黄泉のツガイ"
-      }
-    }
-  },
-  "84": {
-    "id": 84,
-    "nome": "Cuphead a Série",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=cuphead_a_s_rie",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "85": {
-    "id": 85,
-    "nome": "Rooster Fighter",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=rooster_fighter",
-    "link_direto": ""
-  },
-  "86": {
-    "id": 86,
-    "nome": "TOUGEN ANKI",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=tougen_anki",
-    "link_direto": ""
-  },
-  "87": {
-    "id": 87,
-    "nome": "DANDADAN",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dandadan",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Dandadan",
-        "english": "DAN DA DAN",
-        "native": "ダンダダン"
-      }
-    }
-  },
-  "88": {
-    "id": 88,
-    "nome": "PLEASE PUT THEM ON, TAKAMINE-SAN",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=please_put_them_on_takamine_san",
-    "link_direto": ""
-  },
-  "89": {
-    "id": 89,
-    "nome": "SENTENCED TO BE A HERO",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=sentenced_to_be_a_hero",
-    "link_direto": ""
-  },
-  "90": {
-    "id": 90,
-    "nome": "KOWLOON GENERIC ROMANCE",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=kowloon_generic_romance",
-    "link_direto": ""
-  },
-  "91": {
-    "id": 91,
-    "nome": "KAORU HANA WA RIN TO SAKU",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=kaoru_hana_wa_rin_to_saku",
-    "link_direto": ""
-  },
-  "92": {
-    "id": 92,
-    "nome": "THE DARWIN INCIDENT",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=the_darwin_incident",
-    "link_direto": ""
-  },
-  "93": {
-    "id": 93,
-    "nome": "FATE/STRANGE FAKE",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_strange_fake",
-    "link_direto": ""
-  },
-  "94": {
-    "id": 94,
-    "nome": "BLACK TORCH",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=black_torch",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "BLACK TORCH",
-        "english": "BLACK TORCH",
-        "native": "BLACK TORCH"
-      }
-    }
-  },
-  "95": {
-    "id": 95,
-    "nome": "LAZARUS",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=lazarus",
-    "link_direto": ""
-  },
-  "96": {
-    "id": 96,
-    "nome": "ID: Invaded",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=id_invaded",
-    "link_direto": ""
-  },
-  "97": {
-    "id": 97,
-    "nome": "Another",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=another",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Another",
-        "english": "Another",
-        "native": "アナザー"
-      }
-    }
-  },
-  "98": {
-    "id": 98,
-    "nome": "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=zom_100_zombie_ni_naru_made_ni_shitai_100_no_koto",
-    "link_direto": ""
-  },
-  "99": {
-    "id": 99,
-    "nome": "Busamen Gachi Fighter / Uglymug, Epicfighter",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=busamen_gachi_fighter_uglymug_epicfighter",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Busamen Gachi Fighter",
-        "english": "Uglymug, Epicfighter",
-        "native": "ブサメンガチファイター"
-      }
-    }
-  },
-  "100": {
-    "id": 100,
-    "nome": "Nyan koi!",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=nyan_koi",
-    "link_direto": ""
-  },
-  "101": {
-    "id": 101,
-    "nome": "Megaman Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=megaman_dublado",
-    "link_direto": ""
-  },
-  "102": {
-    "id": 102,
-    "nome": "LEGO Star Wars: All-Stars - Droid Tales",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_all_stars_droid_tales",
-    "link_direto": ""
-  },
-  "103": {
-    "id": 103,
-    "nome": "Futari wa Precure Splash Star",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=futari_wa_precure_splash_star",
-    "link_direto": ""
-  },
-  "104": {
-    "id": 104,
-    "nome": "Demon Prince (Dub)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=demon_prince_dub",
-    "link_direto": ""
-  },
-  "105": {
-    "id": 105,
-    "nome": "Death Note Duologia",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=death_note_duologia",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "106": {
-    "id": 106,
-    "nome": "Rokudenashi Majutsu Koushi to Akashic Records",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=rokudenashi_majutsu_koushi_to_akashic_records",
-    "link_direto": ""
-  },
-  "107": {
-    "id": 107,
-    "nome": "Gensou Suikoden II",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=gensou_suikoden_ii",
-    "link_direto": ""
-  },
-  "108": {
-    "id": 108,
-    "nome": "Samurai Champloo",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=samurai_champloo",
-    "link_direto": ""
-  },
-  "109": {
-    "id": 109,
-    "nome": "Sword Art Online Alternative: Gun Gale Online",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=sword_art_online_alternative_gun_gale_online",
-    "link_direto": ""
-  },
-  "110": {
-    "id": 110,
-    "nome": "Witch Watch",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=witch_watch",
-    "link_direto": ""
-  },
-  "111": {
-    "id": 111,
-    "nome": "Dororo",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=dororo",
-    "link_direto": ""
-  },
-  "112": {
-    "id": 112,
-    "nome": "Two Car / Two-Car",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=two_car_two_car",
-    "link_direto": ""
-  },
-  "113": {
-    "id": 113,
-    "nome": "Sonic Underground - 1999",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=sonic_underground_1999",
-    "link_direto": ""
-  },
-  "114": {
-    "id": 114,
-    "nome": "Primeval: New World / Os Heróis",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=primeval_new_world_os_her_is",
-    "link_direto": ""
-  },
-  "115": {
-    "id": 115,
-    "nome": "Tatami Galaxy",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=tatami_galaxy",
-    "link_direto": ""
-  },
-  "116": {
-    "id": 116,
-    "nome": "To Aru Kagaku no Railgun S (Scientific Railgun S)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=to_aru_kagaku_no_railgun_s_scientific_railgun_s",
-    "link_direto": ""
-  },
-  "117": {
-    "id": 117,
-    "nome": "Berserk: O Arco da Era de Ouro",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=berserk_o_arco_da_era_de_ouro",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Kenpuu Denki Berserk",
-        "english": "Berserk",
-        "native": "剣風伝奇ベルセルク"
-      }
-    }
-  },
-  "118": {
-    "id": 118,
-    "nome": "LEGO Bionicle: Jornada Única",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_bionicle_jornada_nica",
-    "link_direto": ""
-  },
-  "119": {
-    "id": 119,
-    "nome": "Recovery of an MMO Junkie / Net-juu no Susume",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=recovery_of_an_mmo_junkie_net_juu_no_susume",
-    "link_direto": ""
-  },
-  "120": {
-    "id": 120,
-    "nome": "All Out!!",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=all_out",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "ALL OUT!!",
-        "english": "All Out!!",
-        "native": "ALL OUT!!"
-      }
-    }
-  },
-  "121": {
-    "id": 121,
-    "nome": "Daitoshokan no Hitsujikai (A Good Librarian Like a Good Shepherd)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=daitoshokan_no_hitsujikai_a_good_librarian_like_a_good_shepherd",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Daitoshokan no Hitsujikai",
-        "english": "A Good Librarian Like a Good Shepherd",
-        "native": "大図書館の羊飼い"
-      }
-    }
-  },
-  "122": {
-    "id": 122,
-    "nome": "Hungry Heart: Wild Striker",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=hungry_heart_wild_striker",
-    "link_direto": ""
-  },
-  "123": {
-    "id": 123,
-    "nome": "Trio Fofura",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=trio_fofura",
-    "link_direto": ""
-  },
-  "124": {
-    "id": 124,
-    "nome": "Highschool of the Dead (HOTD) Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=highschool_of_the_dead_hotd_dublado",
-    "link_direto": ""
-  },
-  "125": {
-    "id": 125,
-    "nome": "Full Metal Panic!",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=full_metal_panic",
-    "link_direto": ""
-  },
-  "126": {
-    "id": 126,
-    "nome": "LEGO Ninjago: Mestres do Spinjitzu",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_ninjago_mestres_do_spinjitzu",
-    "link_direto": ""
-  },
-  "127": {
-    "id": 127,
-    "nome": "A.I.C.O. Incarnation",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=a_i_c_o_incarnation",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "A.I.C.O. -Incarnation-",
-        "english": "A.I.C.O. -Incarnation-",
-        "native": "A.I.C.O. -Incarnation-"
-      }
-    }
-  },
-  "128": {
-    "id": 128,
-    "nome": "A Lenda da Floresta / A Lenda de Aang - 2007",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=a_lenda_da_floresta_a_lenda_de_aang_2007",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "129": {
-    "id": 129,
-    "nome": "Kingdom",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=kingdom",
-    "link_direto": ""
-  },
-  "130": {
-    "id": 130,
-    "nome": "Tokyo Ghoul",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_ghoul",
-    "link_direto": ""
-  },
-  "131": {
-    "id": 131,
-    "nome": "Macross Frontier",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=macross_frontier",
-    "link_direto": ""
-  },
-  "132": {
-    "id": 132,
-    "nome": "Mob Psycho 100 Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=mob_psycho_100_dublado",
-    "link_direto": ""
-  },
-  "133": {
-    "id": 133,
-    "nome": "Attack on Titan",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=attack_on_titan",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Shingeki no Kyojin",
-        "english": "Attack on Titan",
-        "native": "進撃の巨人"
-      }
-    }
-  },
-  "134": {
-    "id": 134,
-    "nome": "Re:Zero",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=re_zero",
-    "link_direto": ""
-  },
-  "135": {
-    "id": 135,
-    "nome": "Tokyo Revengers: Seiya Kessen-hen Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_revengers_seiya_kessen_hen_dublado",
-    "link_direto": ""
-  },
-  "136": {
-    "id": 136,
-    "nome": "Overlord",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=overlord",
-    "link_direto": ""
-  },
-  "137": {
-    "id": 137,
-    "nome": "Skate the Infinity",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=skate_the_infinity",
-    "link_direto": ""
-  },
-  "138": {
-    "id": 138,
-    "nome": "Fire Force (Enen no Shouboutai)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=fire_force_enen_no_shouboutai",
-    "link_direto": ""
-  },
-  "139": {
-    "id": 139,
-    "nome": "Terra Formars",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=terra_formars",
-    "link_direto": ""
-  },
-  "140": {
-    "id": 140,
-    "nome": "Project Destiny",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=project_destiny",
-    "link_direto": ""
-  },
-  "141": {
-    "id": 141,
-    "nome": "Wind Breaker",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=wind_breaker",
-    "link_direto": ""
-  },
-  "142": {
-    "id": 142,
-    "nome": "Hello Kitty and Friends Supercute",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=hello_kitty_and_friends_supercute",
-    "link_direto": ""
-  },
-  "143": {
-    "id": 143,
-    "nome": "Street Fighter II: V Dublado",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=street_fighter_ii_v_dublado",
-    "link_direto": ""
-  },
-  "144": {
-    "id": 144,
-    "nome": "Samurai CPU",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=samurai_cpu",
-    "link_direto": ""
-  },
-  "145": {
-    "id": 145,
-    "nome": "Big Order",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=big_order",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Big Order",
-        "english": "Big Order",
-        "native": "ビッグオーダー"
-      }
-    }
-  },
   "146": {
     "id": 146,
-    "nome": "Cowboy Bebop",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=cowboy_bebop",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Cowboy Bebop",
-        "english": "Cowboy Bebop",
-        "native": "カウボーイビバップ"
-      }
-    }
+    "nome": "Claymore",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=claymore",
+    "link_direto": ""
   },
   "147": {
     "id": 147,
-    "nome": "Black Bullet: 25 anos",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=black_bullet_25_anos",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Black Bullet",
-        "english": "Black Bullet",
-        "native": "ブラック・ブレット"
-      }
-    }
-  },
-  "148": {
-    "id": 148,
-    "nome": "Spy x Family",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=spy_x_family",
-    "link_direto": ""
-  },
-  "149": {
-    "id": 149,
-    "nome": "Pica Pau 1940 - 1972",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=pica_pau_1940_1972",
-    "link_direto": ""
-  },
-  "150": {
-    "id": 150,
-    "nome": "Jujutsu Kaisen",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=jujutsu_kaisen",
-    "link_direto": ""
-  },
-  "151": {
-    "id": 151,
-    "nome": "TENSEI SHITARA SLIME DATTA KEN - OVA",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=tensei_shitara_slime_datta_ken_ova",
-    "link_direto": ""
-  },
-  "152": {
-    "id": 152,
-    "nome": "Os Cavaleiros do Zodíaco: The Lost Canvas",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=os_cavaleiros_do_zod_aco_the_lost_canvas",
-    "link_direto": ""
-  },
-  "153": {
-    "id": 153,
-    "nome": "Starmyu",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=starmyu",
-    "link_direto": ""
-  },
-  "154": {
-    "id": 154,
-    "nome": "LEGO Star Wars: As Aventuras dos Freemaker / LEGO Star Wars: The...",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_as_aventuras_dos_freemaker_lego_star_wars_the",
-    "link_direto": ""
-  },
-  "155": {
-    "id": 155,
-    "nome": "LEGO Elves - Segredos de Elvendale",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_elves_segredos_de_elvendale",
-    "link_direto": ""
-  },
-  "156": {
-    "id": 156,
-    "nome": "Kaleido Star",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=kaleido_star",
-    "link_direto": ""
-  },
-  "157": {
-    "id": 157,
-    "nome": "Tenchi Muyo! (Tenchi Universe)",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=tenchi_muyo_tenchi_universe",
-    "link_direto": ""
-  },
-  "158": {
-    "id": 158,
-    "nome": "Shinryaku! Ika Musume",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=shinryaku_ika_musume",
-    "link_direto": ""
-  },
-  "159": {
-    "id": 159,
-    "nome": "Castlevania",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=castlevania",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "160": {
-    "id": 160,
-    "nome": "As Aventuras de Jack Chan",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=as_aventuras_de_jack_chan",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "161": {
-    "id": 161,
-    "nome": "Nanatsu no Taizai / Seven Deadly Sins / Os Sete Pecados Capitais",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=nanatsu_no_taizai_seven_deadly_sins_os_sete_pecados_capitais",
-    "link_direto": ""
-  },
-  "162": {
-    "id": 162,
-    "nome": "Yu-Gi-Oh! - Completo",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=yu_gi_oh_completo",
-    "link_direto": ""
-  },
-  "163": {
-    "id": 163,
-    "nome": "Azur Lane",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=azur_lane",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Azur Lane",
-        "english": "AZUR LANE",
-        "native": "アズールレーン"
-      }
-    }
-  },
-  "164": {
-    "id": 164,
-    "nome": "Claymore",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=claymore",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "CLAYMORE",
-        "english": "Claymore",
-        "native": "CLAYMORE"
-      }
-    }
-  },
-  "165": {
-    "id": 165,
-    "nome": "BEYBLADE - Metal Fusion 2009",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_metal_fusion_2009",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Metal Fight Beyblade",
-        "english": "Beyblade: Metal Fusion",
-        "native": "メタルファイト ベイブレード"
-      }
-    }
-  },
-  "166": {
-    "id": 166,
-    "nome": "BoJack Horseman",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=bojack_horseman",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
-  },
-  "167": {
-    "id": 167,
     "nome": "Naruto Shippuden",
     "link_bot": "https://t.me/Quinellaadm_bot?start=naruto_shippuden",
     "link_direto": ""
   },
-  "168": {
-    "id": 168,
+  "148": {
+    "id": 148,
+    "nome": "BoJack Horseman",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=bojack_horseman",
+    "link_direto": ""
+  },
+  "149": {
+    "id": 149,
+    "nome": "Shinryaku! Ika Musume",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shinryaku_ika_musume",
+    "link_direto": ""
+  },
+  "150": {
+    "id": 150,
+    "nome": "BEYBLADE - Metal Fusion 2009",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_metal_fusion_2009",
+    "link_direto": ""
+  },
+  "151": {
+    "id": 151,
+    "nome": "Solo Leveling (Ore dake Level Up na Ken)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=solo_leveling_ore_dake_level_up_na_ken",
+    "link_direto": ""
+  },
+  "152": {
+    "id": 152,
+    "nome": "Azur Lane",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=azur_lane",
+    "link_direto": ""
+  },
+  "153": {
+    "id": 153,
     "nome": "Rave Master",
     "link_bot": "https://t.me/Quinellaadm_bot?start=rave_master",
+    "link_direto": ""
+  },
+  "154": {
+    "id": 154,
+    "nome": "Pokémon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=pok_mon",
+    "link_direto": ""
+  },
+  "155": {
+    "id": 155,
+    "nome": "Castlevania",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=castlevania",
+    "link_direto": ""
+  },
+  "156": {
+    "id": 156,
+    "nome": "Buttobi!! CPU",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=buttobi_cpu",
+    "link_direto": ""
+  },
+  "157": {
+    "id": 157,
+    "nome": "Mashle: Magic and Muscles",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=mashle_magic_and_muscles",
+    "link_direto": ""
+  },
+  "158": {
+    "id": 158,
+    "nome": "Vinland Saga Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=vinland_saga_dublado",
+    "link_direto": ""
+  },
+  "159": {
+    "id": 159,
+    "nome": "Mashle Shinkakusha Kouho Senbatsu Shiken-hen Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=mashle_shinkakusha_kouho_senbatsu_shiken_hen_dublado",
+    "link_direto": ""
+  },
+  "160": {
+    "id": 160,
+    "nome": "Youjo senki",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=youjo_senki",
+    "link_direto": ""
+  },
+  "161": {
+    "id": 161,
+    "nome": "Fate / EXTRA Last Encore || Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_extra_last_encore_dublado",
+    "link_direto": ""
+  },
+  "162": {
+    "id": 162,
+    "nome": "Pica Pau 1940 - 1972",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=pica_pau_1940_1972",
+    "link_direto": ""
+  },
+  "163": {
+    "id": 163,
+    "nome": "Barom One",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=barom_one",
+    "link_direto": ""
+  },
+  "164": {
+    "id": 164,
+    "nome": "Kimi wa Meido-sama.",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kimi_wa_meido_sama",
+    "link_direto": ""
+  },
+  "165": {
+    "id": 165,
+    "nome": "Beyblade dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_dublado",
+    "link_direto": ""
+  },
+  "166": {
+    "id": 166,
+    "nome": "Black butler",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=black_butler",
+    "link_direto": ""
+  },
+  "167": {
+    "id": 167,
+    "nome": "Street Fighter II V Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=street_fighter_ii_v_dublado",
+    "link_direto": ""
+  },
+  "168": {
+    "id": 168,
+    "nome": "Monster",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=monster",
+    "link_direto": ""
+  },
+  "169": {
+    "id": 169,
+    "nome": "Cowboy Bebop",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=cowboy_bebop",
+    "link_direto": ""
+  },
+  "170": {
+    "id": 170,
+    "nome": "Captain Tsubasa",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=captain_tsubasa",
+    "link_direto": ""
+  },
+  "171": {
+    "id": 171,
+    "nome": "No Game No Life",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=no_game_no_life",
+    "link_direto": ""
+  },
+  "172": {
+    "id": 172,
+    "nome": "Hataraku Maou-sama",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=hataraku_maou_sama",
+    "link_direto": ""
+  },
+  "173": {
+    "id": 173,
+    "nome": "Akashic Records of Bastard Magical Instructor",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=akashic_records_of_bastard_magical_instructor",
+    "link_direto": ""
+  },
+  "174": {
+    "id": 174,
+    "nome": "LEGO Star Wars: As Aventuras dos Freemaker / LEGO Star Wars: The Freemaker Adventures Lego Star Wars: As Aventuras dos Freemaker",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_as_aventuras_dos_freemaker_lego_star_wars_the_freemaker_adventures_lego_star_wars_as_aventuras_dos_freemaker",
+    "link_direto": ""
+  },
+  "175": {
+    "id": 175,
+    "nome": "Yu-Gi-Oh! - Completo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yu_gi_oh_completo",
+    "link_direto": ""
+  },
+  "176": {
+    "id": 176,
+    "nome": "Dragon ball Z",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_z",
+    "link_direto": ""
+  },
+  "177": {
+    "id": 177,
+    "nome": "Arcane",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=arcane",
+    "link_direto": ""
+  },
+  "178": {
+    "id": 178,
+    "nome": "Fena: Pirate Princess / Fena: Princesa Pirata",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fena_pirate_princess_fena_princesa_pirata",
+    "link_direto": ""
+  },
+  "179": {
+    "id": 179,
+    "nome": "Death Note - Série 2006",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=death_note_s_rie_2006",
+    "link_direto": ""
+  },
+  "180": {
+    "id": 180,
+    "nome": "Dragon Ball Super Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_super_dublado",
+    "link_direto": ""
+  },
+  "181": {
+    "id": 181,
+    "nome": "Big Mouth",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=big_mouth",
+    "link_direto": ""
+  },
+  "182": {
+    "id": 182,
+    "nome": "Solo leveling",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=solo_leveling",
+    "link_direto": ""
+  },
+  "183": {
+    "id": 183,
+    "nome": "Nanatsu no Taizai / Seven Deadly Sins / Os Sete Pecados Capitais",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=nanatsu_no_taizai_seven_deadly_sins_os_sete_pecados_capitais",
+    "link_direto": ""
+  },
+  "184": {
+    "id": 184,
+    "nome": "As Aventuras de Jack Chan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=as_aventuras_de_jack_chan",
+    "link_direto": ""
+  },
+  "187": {
+    "id": 187,
+    "nome": "One Punch Man",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=one_punch_man",
+    "link_direto": ""
+  },
+  "188": {
+    "id": 188,
+    "nome": "Spy × Family",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=spy_family",
+    "link_direto": ""
+  },
+  "189": {
+    "id": 189,
+    "nome": "Jujutsu Kaisen",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=jujutsu_kaisen",
+    "link_direto": ""
+  },
+  "190": {
+    "id": 190,
+    "nome": "One piece",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=one_piece",
+    "link_direto": ""
+  },
+  "191": {
+    "id": 191,
+    "nome": "Kaleido Star",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kaleido_star",
+    "link_direto": ""
+  },
+  "192": {
+    "id": 192,
+    "nome": "Tenchi Muyo! (Tenchi Universe)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tenchi_muyo_tenchi_universe",
+    "link_direto": ""
+  },
+  "193": {
+    "id": 193,
+    "nome": "LEGO Elves - Segredos de Elvendale",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_elves_segredos_de_elvendale",
+    "link_direto": ""
+  },
+  "194": {
+    "id": 194,
+    "nome": "Os Cavaleiros do Zodíaco: The Lost Canvas",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=os_cavaleiros_do_zod_aco_the_lost_canvas",
+    "link_direto": ""
+  },
+  "195": {
+    "id": 195,
+    "nome": "Starmyu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=starmyu",
+    "link_direto": ""
+  },
+  "196": {
+    "id": 196,
+    "nome": "TENSEI SHITARA SLIME DATTA KEN - OVA",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tensei_shitara_slime_datta_ken_ova",
+    "link_direto": ""
+  },
+  "197": {
+    "id": 197,
+    "nome": "Slime Taoshite 300-nen",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=slime_taoshite_300_nen",
+    "link_direto": ""
+  },
+  "198": {
+    "id": 198,
+    "nome": "OverLord",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=overlord",
+    "link_direto": ""
+  },
+  "199": {
+    "id": 199,
+    "nome": "Wind Breaker",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=wind_breaker",
+    "link_direto": ""
+  },
+  "200": {
+    "id": 200,
+    "nome": "Hell's Paradise: Jigokuraku",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=hell_s_paradise_jigokuraku",
+    "link_direto": ""
+  },
+  "201": {
+    "id": 201,
+    "nome": "Takt Op. Destiny",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=takt_op_destiny",
+    "link_direto": ""
+  },
+  "202": {
+    "id": 202,
+    "nome": "Koro-sensei Quest! / Koro Sensei Quest!",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=koro_sensei_quest_koro_sensei_quest",
+    "link_direto": ""
+  },
+  "203": {
+    "id": 203,
+    "nome": "Fire Force (Enen no Shouboutai)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fire_force_enen_no_shouboutai",
+    "link_direto": ""
+  },
+  "204": {
+    "id": 204,
+    "nome": "Sōsō no Frieren",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=s_s_no_frieren",
+    "link_direto": ""
+  },
+  "205": {
+    "id": 205,
+    "nome": "Tokyo Revengers Seiya Kessen-hen Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_revengers_seiya_kessen_hen_dublado",
+    "link_direto": ""
+  },
+  "206": {
+    "id": 206,
+    "nome": "Re:Zero",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=re_zero",
+    "link_direto": ""
+  },
+  "207": {
+    "id": 207,
+    "nome": "Shinka no mi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shinka_no_mi",
+    "link_direto": ""
+  },
+  "208": {
+    "id": 208,
+    "nome": "Attack on Titan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=attack_on_titan",
+    "link_direto": ""
+  },
+  "209": {
+    "id": 209,
+    "nome": "Mob Psycho 100 Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=mob_psycho_100_dublado",
+    "link_direto": ""
+  },
+  "210": {
+    "id": 210,
+    "nome": "tatoeba the last dungeon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tatoeba_the_last_dungeon",
+    "link_direto": ""
+  },
+  "211": {
+    "id": 211,
+    "nome": "Tokyo Ghoul",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_ghoul",
+    "link_direto": ""
+  },
+  "212": {
+    "id": 212,
+    "nome": "Kingdom",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kingdom",
+    "link_direto": ""
+  },
+  "213": {
+    "id": 213,
+    "nome": "A Lenda de Vox Machina - 2022",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=a_lenda_de_vox_machina_2022",
+    "link_direto": ""
+  },
+  "214": {
+    "id": 214,
+    "nome": "A.I.C.O Incarnation",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=a_i_c_o_incarnation",
+    "link_direto": ""
+  },
+  "215": {
+    "id": 215,
+    "nome": "Fate stay night",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_stay_night",
+    "link_direto": ""
+  },
+  "216": {
+    "id": 216,
+    "nome": "LEGO Friends: Meninas em Missão",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_friends_meninas_em_miss_o",
+    "link_direto": ""
+  },
+  "217": {
+    "id": 217,
+    "nome": "Hyouken no Majutsushi ga Sekai wo Suberu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=hyouken_no_majutsushi_ga_sekai_wo_suberu",
+    "link_direto": ""
+  },
+  "218": {
+    "id": 218,
+    "nome": "Onix Equinox",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=onix_equinox",
+    "link_direto": ""
+  },
+  "219": {
+    "id": 219,
+    "nome": "Shikanoko Nokonoko Koshitantan Minha Amiga Nokotan É um Cervo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shikanoko_nokonoko_koshitantan_minha_amiga_nokotan_um_cervo",
+    "link_direto": ""
+  },
+  "220": {
+    "id": 220,
+    "nome": "A3! Season Spring & Summer",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=a3_season_spring_summer",
+    "link_direto": ""
+  },
+  "221": {
+    "id": 221,
+    "nome": "Recovery of an MMO Junkie / Net Juu No Susume",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=recovery_of_an_mmo_junkie_net_juu_no_susume",
+    "link_direto": ""
+  },
+  "222": {
+    "id": 222,
+    "nome": "LEGO Bionicle - Jornada Épica",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_bionicle_jornada_pica",
+    "link_direto": ""
+  },
+  "223": {
+    "id": 223,
+    "nome": "Medabots (Dub) 1999",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=medabots_dub_1999",
+    "link_direto": ""
+  },
+  "224": {
+    "id": 224,
+    "nome": "Hungry Heart: Wild Striker",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=hungry_heart_wild_striker",
+    "link_direto": ""
+  },
+  "225": {
+    "id": 225,
+    "nome": "Viewtiful Joe",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=viewtiful_joe",
+    "link_direto": ""
+  },
+  "226": {
+    "id": 226,
+    "nome": "Dead Fantasy 2007",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dead_fantasy_2007",
+    "link_direto": ""
+  },
+  "227": {
+    "id": 227,
+    "nome": "Haikyuu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=haikyuu",
+    "link_direto": ""
+  },
+  "228": {
+    "id": 228,
+    "nome": "Fate/Apocrypha || Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_apocrypha_dublado",
+    "link_direto": ""
+  },
+  "229": {
+    "id": 229,
+    "nome": "junji ito Collection",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=junji_ito_collection",
+    "link_direto": ""
+  },
+  "230": {
+    "id": 230,
+    "nome": "Gankutsuou: O Conde de Monte Cristo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=gankutsuou_o_conde_de_monte_cristo",
+    "link_direto": ""
+  },
+  "231": {
+    "id": 231,
+    "nome": "Nanbaka",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=nanbaka",
+    "link_direto": ""
+  },
+  "232": {
+    "id": 232,
+    "nome": "Caligula",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=caligula",
+    "link_direto": ""
+  },
+  "233": {
+    "id": 233,
+    "nome": "Tokyo Revengers (L)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_revengers_l",
+    "link_direto": ""
+  },
+  "234": {
+    "id": 234,
+    "nome": "Dear Boys",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dear_boys",
+    "link_direto": ""
+  },
+  "235": {
+    "id": 235,
+    "nome": "Anima Yell!",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=anima_yell",
+    "link_direto": ""
+  },
+  "236": {
+    "id": 236,
+    "nome": "Comando das criaturas",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=comando_das_criaturas",
+    "link_direto": ""
+  },
+  "237": {
+    "id": 237,
+    "nome": "Lego Ninjago: Mestres do Spinjitzu 2011",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_ninjago_mestres_do_spinjitzu_2011",
+    "link_direto": ""
+  },
+  "238": {
+    "id": 238,
+    "nome": "Dragon Age: Absolvição",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_age_absolvi_o",
+    "link_direto": ""
+  },
+  "239": {
+    "id": 239,
+    "nome": "Kamisama Hajimemashita",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kamisama_hajimemashita",
+    "link_direto": ""
+  },
+  "240": {
+    "id": 240,
+    "nome": "The Misfit of Demon King Academy",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=the_misfit_of_demon_king_academy",
+    "link_direto": ""
+  },
+  "241": {
+    "id": 241,
+    "nome": "She-Ra A Princesa do Poder",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=she_ra_a_princesa_do_poder",
+    "link_direto": ""
+  },
+  "242": {
+    "id": 242,
+    "nome": "Baki: O Campeão",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=baki_o_campe_o",
+    "link_direto": ""
+  },
+  "243": {
+    "id": 243,
+    "nome": "black Lagoon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=black_lagoon",
+    "link_direto": ""
+  },
+  "244": {
+    "id": 244,
+    "nome": "Ashita no Nadja",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=ashita_no_nadja",
+    "link_direto": ""
+  },
+  "245": {
+    "id": 245,
+    "nome": "Monsuno 2012",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=monsuno_2012",
+    "link_direto": ""
+  },
+  "247": {
+    "id": 247,
+    "nome": "I Parry Everything",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=i_parry_everything",
+    "link_direto": ""
+  },
+  "249": {
+    "id": 249,
+    "nome": "Shangri-La Frontier",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shangri_la_frontier",
+    "link_direto": ""
+  },
+  "250": {
+    "id": 250,
+    "nome": "Radiant",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=radiant",
+    "link_direto": ""
+  },
+  "251": {
+    "id": 251,
+    "nome": "Cuphead a Série",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=cuphead_a_s_rie",
+    "link_direto": ""
+  },
+  "252": {
+    "id": 252,
+    "nome": "LEGO Star Wars: All-Stars Lego Star Wars: All-Stars",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_all_stars_lego_star_wars_all_stars",
+    "link_direto": ""
+  },
+  "253": {
+    "id": 253,
+    "nome": "Akudama Drive",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=akudama_drive",
+    "link_direto": ""
+  },
+  "254": {
+    "id": 254,
+    "nome": "Junji Ito - Histórias Macabras do Japão",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=junji_ito_hist_rias_macabras_do_jap_o",
+    "link_direto": ""
+  },
+  "255": {
+    "id": 255,
+    "nome": "Sinbad no Bouken / Magi As Aventuras de Sinbad",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sinbad_no_bouken_magi_as_aventuras_de_sinbad",
+    "link_direto": ""
+  },
+  "256": {
+    "id": 256,
+    "nome": "Star Wars - Histórias dos Jedi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=star_wars_hist_rias_dos_jedi",
+    "link_direto": ""
+  },
+  "257": {
+    "id": 257,
+    "nome": "Natsume Yuujinchou Shichi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=natsume_yuujinchou_shichi",
+    "link_direto": ""
+  },
+  "258": {
+    "id": 258,
+    "nome": "Futari Wa Precure! | 1ª Temporada | 2004-2005.",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=futari_wa_precure_1_temporada_2004_2005",
+    "link_direto": ""
+  },
+  "259": {
+    "id": 259,
+    "nome": "Kimetsu no Yaiba Hashira Geiko-hen Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kimetsu_no_yaiba_hashira_geiko_hen_dublado",
+    "link_direto": ""
+  },
+  "260": {
+    "id": 260,
+    "nome": "Yubisaki to Renren/A Sign of Affection",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yubisaki_to_renren_a_sign_of_affection",
+    "link_direto": ""
+  },
+  "261": {
+    "id": 261,
+    "nome": "Wakfu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=wakfu",
+    "link_direto": ""
+  },
+  "262": {
+    "id": 262,
+    "nome": "Pet",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=pet",
+    "link_direto": ""
+  },
+  "263": {
+    "id": 263,
+    "nome": "Black clover",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=black_clover",
+    "link_direto": ""
+  },
+  "264": {
+    "id": 264,
+    "nome": "Saikano / Saishuu Heiki Kanojo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=saikano_saishuu_heiki_kanojo",
+    "link_direto": ""
+  },
+  "265": {
+    "id": 265,
+    "nome": "Witch Hat Atelier",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=witch_hat_atelier",
+    "link_direto": ""
+  },
+  "266": {
+    "id": 266,
+    "nome": "Godzilla: Singular Point",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=godzilla_singular_point",
+    "link_direto": ""
+  },
+  "267": {
+    "id": 267,
+    "nome": "Yumemiru Danshi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yumemiru_danshi",
+    "link_direto": ""
+  },
+  "268": {
+    "id": 268,
+    "nome": "Record of Ragnarok / Shuumatsu no Walküre",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=record_of_ragnarok_shuumatsu_no_walk_re",
+    "link_direto": ""
+  },
+  "269": {
+    "id": 269,
+    "nome": "Yu Yu Hakusho",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yu_yu_hakusho",
+    "link_direto": ""
+  },
+  "270": {
+    "id": 270,
+    "nome": "Berserk Ougon Jidai-hen – Memorial Edition Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=berserk_ougon_jidai_hen_memorial_edition_dublado",
+    "link_direto": ""
+  },
+  "271": {
+    "id": 271,
+    "nome": "Dragon Raja -The Blazing Dawn- Long Zu (Raça dos Dragões)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_raja_the_blazing_dawn_long_zu_ra_a_dos_drag_es",
+    "link_direto": ""
+  },
+  "272": {
+    "id": 272,
+    "nome": "Teekyuu / Teekyu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=teekyuu_teekyu",
+    "link_direto": ""
+  },
+  "273": {
+    "id": 273,
+    "nome": "Noragami",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=noragami",
+    "link_direto": ""
+  },
+  "274": {
+    "id": 274,
+    "nome": "Super Campeões",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=super_campe_es",
+    "link_direto": ""
+  },
+  "275": {
+    "id": 275,
+    "nome": "Wonder Egg Priority",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=wonder_egg_priority",
+    "link_direto": ""
+  },
+  "276": {
+    "id": 276,
+    "nome": "Kekkai Sensen (Blood Blockade Battlefront)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kekkai_sensen_blood_blockade_battlefront",
+    "link_direto": ""
+  },
+  "277": {
+    "id": 277,
+    "nome": "Meu Casamento Feliz",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=meu_casamento_feliz",
+    "link_direto": ""
+  },
+  "281": {
+    "id": 281,
+    "nome": "Berserk: O Arco da Era de Ouro",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=berserk_o_arco_da_era_de_ouro",
+    "link_direto": ""
+  },
+  "282": {
+    "id": 282,
+    "nome": "To Be Hero X Tu Bian Yingxiong X (Herói Mutante X)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=to_be_hero_x_tu_bian_yingxiong_x_her_i_mutante_x",
+    "link_direto": ""
+  },
+  "283": {
+    "id": 283,
+    "nome": "Suicide squad isekai",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=suicide_squad_isekai",
+    "link_direto": ""
+  },
+  "284": {
+    "id": 284,
+    "nome": "King's Raid: Successors of the Will",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=king_s_raid_successors_of_the_will",
+    "link_direto": ""
+  },
+  "285": {
+    "id": 285,
+    "nome": "Sonic Underground - 1999",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sonic_underground_1999",
+    "link_direto": ""
+  },
+  "286": {
+    "id": 286,
+    "nome": "Last Man / Lastman",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=last_man_lastman",
+    "link_direto": ""
+  },
+  "287": {
+    "id": 287,
+    "nome": "Dororo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dororo",
+    "link_direto": ""
+  },
+  "288": {
+    "id": 288,
+    "nome": "Witch Watch",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=witch_watch",
+    "link_direto": ""
+  },
+  "289": {
+    "id": 289,
+    "nome": "Sword Art Online Alternative: Gun Gale Online",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sword_art_online_alternative_gun_gale_online",
+    "link_direto": ""
+  },
+  "290": {
+    "id": 290,
+    "nome": "samurai champloo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=samurai_champloo",
+    "link_direto": ""
+  },
+  "291": {
+    "id": 291,
+    "nome": "Serial experiments lain",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=serial_experiments_lain",
+    "link_direto": ""
+  },
+  "292": {
+    "id": 292,
+    "nome": "Bakumatsu Rock / Samurai Jam Bakumatsu Rock",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=bakumatsu_rock_samurai_jam_bakumatsu_rock",
+    "link_direto": ""
+  },
+  "293": {
+    "id": 293,
+    "nome": "Owari no Seraph",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=owari_no_seraph",
+    "link_direto": ""
+  },
+  "294": {
+    "id": 294,
+    "nome": "Kusuriya no Hitorigoto",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kusuriya_no_hitorigoto",
+    "link_direto": ""
+  },
+  "295": {
+    "id": 295,
+    "nome": "Cowboy Bebop (Dub)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=cowboy_bebop_dub",
+    "link_direto": ""
+  },
+  "296": {
+    "id": 296,
+    "nome": "LEGO Star Wars: All-Stars - Curtas",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_all_stars_curtas",
+    "link_direto": ""
+  },
+  "297": {
+    "id": 297,
+    "nome": "Musumet dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=musumet_dublado",
+    "link_direto": ""
+  },
+  "298": {
+    "id": 298,
+    "nome": "Busamen Gachi Fighter / Uglymug, Epicfighter",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=busamen_gachi_fighter_uglymug_epicfighter",
+    "link_direto": ""
+  },
+  "299": {
+    "id": 299,
+    "nome": "Gintama",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=gintama",
+    "link_direto": ""
+  },
+  "300": {
+    "id": 300,
+    "nome": "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=zom_100_zombie_ni_naru_made_ni_shitai_100_no_koto",
+    "link_direto": ""
+  },
+  "301": {
+    "id": 301,
+    "nome": "Another",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=another",
+    "link_direto": ""
+  },
+  "302": {
+    "id": 302,
+    "nome": "ID: Invaded",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=id_invaded",
+    "link_direto": ""
+  },
+  "303": {
+    "id": 303,
+    "nome": "BLACK TORCH",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=black_torch",
+    "link_direto": ""
+  },
+  "304": {
+    "id": 304,
+    "nome": "KANAN-SAMA WA AKUMADE CHOROI",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kanan_sama_wa_akumade_choroi",
+    "link_direto": ""
+  },
+  "305": {
+    "id": 305,
+    "nome": "FATE/STRANGE FAKE",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_strange_fake",
+    "link_direto": ""
+  },
+  "306": {
+    "id": 306,
+    "nome": "THE DARWIN INCIDENT",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=the_darwin_incident",
+    "link_direto": ""
+  },
+  "307": {
+    "id": 307,
+    "nome": "KAORU HANA WA RIN TO SAKU",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kaoru_hana_wa_rin_to_saku",
+    "link_direto": ""
+  },
+  "308": {
+    "id": 308,
+    "nome": "KOWLOON GENERIC ROMANCE",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kowloon_generic_romance",
+    "link_direto": ""
+  },
+  "309": {
+    "id": 309,
+    "nome": "SAKAMOTO DAYS",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sakamoto_days",
+    "link_direto": ""
+  },
+  "310": {
+    "id": 310,
+    "nome": "SENTENCED TO BE A HERO",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sentenced_to_be_a_hero",
+    "link_direto": ""
+  },
+  "311": {
+    "id": 311,
+    "nome": "LAZARUS",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lazarus",
+    "link_direto": ""
+  },
+  "312": {
+    "id": 312,
+    "nome": "PLEASE PUT THEM ON, TAKAMINE-SAN",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=please_put_them_on_takamine_san",
+    "link_direto": ""
+  },
+  "313": {
+    "id": 313,
+    "nome": "SANDA",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sanda",
+    "link_direto": ""
+  },
+  "314": {
+    "id": 314,
+    "nome": "TOUGEN ANKI",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tougen_anki",
+    "link_direto": ""
+  },
+  "315": {
+    "id": 315,
+    "nome": "Rooster Fighter",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=rooster_fighter",
+    "link_direto": ""
+  },
+  "317": {
+    "id": 317,
+    "nome": "Gakkougurashi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=gakkougurashi",
+    "link_direto": ""
+  },
+  "318": {
+    "id": 318,
+    "nome": "Daemons of the Shadow Realm / Yomi no Tsugai",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=daemons_of_the_shadow_realm_yomi_no_tsugai",
+    "link_direto": ""
+  },
+  "321": {
+    "id": 321,
+    "nome": "Dan Da Dan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dan_da_dan",
+    "link_direto": ""
+  },
+  "322": {
+    "id": 322,
+    "nome": "Futurama",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=futurama",
+    "link_direto": ""
+  },
+  "323": {
+    "id": 323,
+    "nome": "JoJo's Bizarre Adventure",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=jojo_s_bizarre_adventure",
+    "link_direto": ""
+  },
+  "324": {
+    "id": 324,
+    "nome": "Boruto: Naruto next Generations",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=boruto_naruto_next_generations",
+    "link_direto": ""
+  },
+  "325": {
+    "id": 325,
+    "nome": "Demon Slayer / Kimetsu no Yaiba",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=demon_slayer_kimetsu_no_yaiba",
+    "link_direto": ""
+  },
+  "23550": {
+    "id": 23550,
+    "nome": "Claymore",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=claymore",
     "link_direto": ""
   },
   "23551": {
@@ -1309,6 +1035,18 @@
     "id": 23552,
     "nome": "Sakura Card Captors (1998)",
     "link_bot": "https://t.me/Quinellaadm_bot?start=sakura_card_captors_1998",
+    "link_direto": ""
+  },
+  "23553": {
+    "id": 23553,
+    "nome": "Nanatsu no Taizai / Seven Deadly Sins / Os Sete Pecados Capitais",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=nanatsu_no_taizai_seven_deadly_sins_os_sete_pecados_capitais",
+    "link_direto": ""
+  },
+  "23554": {
+    "id": 23554,
+    "nome": "Yu-Gi-Oh! - Completo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yu_gi_oh_completo",
     "link_direto": ""
   },
   "23555": {
@@ -1333,15 +1071,7 @@
     "id": 23558,
     "nome": "Chainsaw Man",
     "link_bot": "https://t.me/Quinellaadm_bot?start=chainsaw_man",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Chainsaw Man",
-        "english": "Chainsaw Man",
-        "native": "チェンソーマン"
-      }
-    }
+    "link_direto": ""
   },
   "23559": {
     "id": 23559,
@@ -1353,20 +1083,24 @@
     "id": 23560,
     "nome": "Cyberpunk: Mercenários",
     "link_bot": "https://t.me/Quinellaadm_bot?start=cyberpunk_mercen_rios",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Cyberpunk: Edgerunners",
-        "english": "Cyberpunk: Edgerunners",
-        "native": "サイバーパンク エッジランナーズ"
-      }
-    }
+    "link_direto": ""
   },
   "23561": {
     "id": 23561,
     "nome": "Shaman King",
     "link_bot": "https://t.me/Quinellaadm_bot?start=shaman_king",
+    "link_direto": ""
+  },
+  "23562": {
+    "id": 23562,
+    "nome": "Pokémon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=pok_mon",
+    "link_direto": ""
+  },
+  "23563": {
+    "id": 23563,
+    "nome": "Castlevania",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=castlevania",
     "link_direto": ""
   },
   "23564": {
@@ -1379,29 +1113,13 @@
     "id": 23565,
     "nome": "Akame ga kill",
     "link_bot": "https://t.me/Quinellaadm_bot?start=akame_ga_kill",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Akame ga Kill!",
-        "english": "Akame ga Kill!",
-        "native": "アカメが斬る！"
-      }
-    }
+    "link_direto": ""
   },
   "23566": {
     "id": 23566,
     "nome": "Ajin (Dub) 2016",
     "link_bot": "https://t.me/Quinellaadm_bot?start=ajin_dub_2016",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Ajin",
-        "english": "AJIN: Demi-Human",
-        "native": "亜人"
-      }
-    }
+    "link_direto": ""
   },
   "23567": {
     "id": 23567,
@@ -1493,6 +1211,12 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=platinum_end",
     "link_direto": ""
   },
+  "23582": {
+    "id": 23582,
+    "nome": "As Aventuras de Jack Chan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=as_aventuras_de_jack_chan",
+    "link_direto": ""
+  },
   "23583": {
     "id": 23583,
     "nome": "Gantz Dublado",
@@ -1521,29 +1245,13 @@
     "id": 23587,
     "nome": "2.5-jigen no Ririsa / Ririsa, Uma Garota em 2.5D",
     "link_bot": "https://t.me/Quinellaadm_bot?start=2_5_jigen_no_ririsa_ririsa_uma_garota_em_2_5d",
-    "link_direto": "",
-    "verificacao": {
-      "status": "sugestao",
-      "titulos": {
-        "romaji": "2.5-jigen no Ririsa 2nd Season",
-        "english": null,
-        "native": "2.5次元の誘惑 第2期"
-      }
-    }
+    "link_direto": ""
   },
   "23588": {
     "id": 23588,
     "nome": "Arifureta Sekai Saikyou",
     "link_bot": "https://t.me/Quinellaadm_bot?start=arifureta_sekai_saikyou",
-    "link_direto": "",
-    "verificacao": {
-      "status": "sugestao",
-      "titulos": {
-        "romaji": "Arifureta Shokugyou de Sekai Saikyou",
-        "english": "Arifureta: From Commonplace to World's Strongest",
-        "native": "ありふれた職業で世界最強"
-      }
-    }
+    "link_direto": ""
   },
   "23589": {
     "id": 23589,
@@ -1567,15 +1275,7 @@
     "id": 23592,
     "nome": "Demon Lord Dante dublado",
     "link_bot": "https://t.me/Quinellaadm_bot?start=demon_lord_dante_dublado",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Maou Dante",
-        "english": "Demon Lord Dante",
-        "native": "魔王ダンテ"
-      }
-    }
+    "link_direto": ""
   },
   "23593": {
     "id": 23593,
@@ -1587,15 +1287,7 @@
     "id": 23594,
     "nome": "Bleach",
     "link_bot": "https://t.me/Quinellaadm_bot?start=bleach",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "BLEACH",
-        "english": "Bleach",
-        "native": "BLEACH"
-      }
-    }
+    "link_direto": ""
   },
   "23595": {
     "id": 23595,
@@ -1613,15 +1305,7 @@
     "id": 23597,
     "nome": "Brave 10 Dublado",
     "link_bot": "https://t.me/Quinellaadm_bot?start=brave_10_dublado",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Brave 10",
-        "english": null,
-        "native": "ブレイブ・テン"
-      }
-    }
+    "link_direto": ""
   },
   "23598": {
     "id": 23598,
@@ -1633,20 +1317,48 @@
     "id": 23599,
     "nome": "Darling in the franxx",
     "link_bot": "https://t.me/Quinellaadm_bot?start=darling_in_the_franxx",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Darling in the Franxx",
-        "english": "DARLING in the FRANXX",
-        "native": "ダーリン・イン・ザ・フランキス"
-      }
-    }
+    "link_direto": ""
+  },
+  "23600": {
+    "id": 23600,
+    "nome": "Shinryaku! Ika Musume",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shinryaku_ika_musume",
+    "link_direto": ""
+  },
+  "23601": {
+    "id": 23601,
+    "nome": "Azur Lane",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=azur_lane",
+    "link_direto": ""
+  },
+  "23602": {
+    "id": 23602,
+    "nome": "Rave Master",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=rave_master",
+    "link_direto": ""
+  },
+  "23604": {
+    "id": 23604,
+    "nome": "BEYBLADE - Metal Fusion 2009",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_metal_fusion_2009",
+    "link_direto": ""
+  },
+  "23605": {
+    "id": 23605,
+    "nome": "Solo Leveling (Ore dake Level Up na Ken)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=solo_leveling_ore_dake_level_up_na_ken",
+    "link_direto": ""
   },
   "23606": {
     "id": 23606,
     "nome": "Tomo-chan wa Onnanoko! Tomo-chan Is a Girl!",
     "link_bot": "https://t.me/Quinellaadm_bot?start=tomo_chan_wa_onnanoko_tomo_chan_is_a_girl",
+    "link_direto": ""
+  },
+  "23607": {
+    "id": 23607,
+    "nome": "Pica Pau 1940 - 1972",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=pica_pau_1940_1972",
     "link_direto": ""
   },
   "23608": {
@@ -1655,10 +1367,76 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=spy_family",
     "link_direto": ""
   },
+  "23610": {
+    "id": 23610,
+    "nome": "Dragon ball Z",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_z",
+    "link_direto": ""
+  },
+  "23611": {
+    "id": 23611,
+    "nome": "Jujutsu Kaisen",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=jujutsu_kaisen",
+    "link_direto": ""
+  },
+  "23612": {
+    "id": 23612,
+    "nome": "Dragon Ball Super Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_super_dublado",
+    "link_direto": ""
+  },
+  "23613": {
+    "id": 23613,
+    "nome": "One piece",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=one_piece",
+    "link_direto": ""
+  },
+  "23614": {
+    "id": 23614,
+    "nome": "One Punch Man",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=one_punch_man",
+    "link_direto": ""
+  },
+  "23615": {
+    "id": 23615,
+    "nome": "Kaleido Star",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kaleido_star",
+    "link_direto": ""
+  },
+  "23616": {
+    "id": 23616,
+    "nome": "Tenchi Muyo! (Tenchi Universe)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tenchi_muyo_tenchi_universe",
+    "link_direto": ""
+  },
+  "23617": {
+    "id": 23617,
+    "nome": "LEGO Elves - Segredos de Elvendale",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_elves_segredos_de_elvendale",
+    "link_direto": ""
+  },
+  "23618": {
+    "id": 23618,
+    "nome": "Os Cavaleiros do Zodíaco: The Lost Canvas",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=os_cavaleiros_do_zod_aco_the_lost_canvas",
+    "link_direto": ""
+  },
   "23619": {
     "id": 23619,
     "nome": "LEGO Star Wars: As Aventuras dos Freemaker / LEGO Star Wars: The Freemaker Adventures Lego Star Wars: As Aventuras dos Freemaker",
     "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_as_aventuras_dos_freemaker_lego_star_wars_the_freemaker_adventures_lego_star_wars_as_aventuras_dos_freemaker",
+    "link_direto": ""
+  },
+  "23620": {
+    "id": 23620,
+    "nome": "Starmyu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=starmyu",
+    "link_direto": ""
+  },
+  "23621": {
+    "id": 23621,
+    "nome": "TENSEI SHITARA SLIME DATTA KEN - OVA",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tensei_shitara_slime_datta_ken_ova",
     "link_direto": ""
   },
   "23622": {
@@ -1667,38 +1445,46 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=slime_taoshite_300_nen",
     "link_direto": ""
   },
+  "23623": {
+    "id": 23623,
+    "nome": "Cowboy Bebop",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=cowboy_bebop",
+    "link_direto": ""
+  },
   "23624": {
     "id": 23624,
     "nome": "Big Mouth",
     "link_bot": "https://t.me/Quinellaadm_bot?start=big_mouth",
-    "link_direto": "",
-    "verificacao": {
-      "status": "sugestao",
-      "titulos": {
-        "romaji": "Big Mouth Do Do",
-        "english": null,
-        "native": "大嘴巴嘟嘟"
-      }
-    }
+    "link_direto": ""
+  },
+  "23625": {
+    "id": 23625,
+    "nome": "OverLord",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=overlord",
+    "link_direto": ""
+  },
+  "23626": {
+    "id": 23626,
+    "nome": "Street Fighter II V Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=street_fighter_ii_v_dublado",
+    "link_direto": ""
   },
   "23627": {
     "id": 23627,
     "nome": "Buttobi!! CPU",
     "link_bot": "https://t.me/Quinellaadm_bot?start=buttobi_cpu",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Buttobi!! CPU",
-        "english": "I Dream of Mimi",
-        "native": "ぶっとび!!CPU"
-      }
-    }
+    "link_direto": ""
   },
   "23628": {
     "id": 23628,
     "nome": "Hell's Paradise: Jigokuraku",
     "link_bot": "https://t.me/Quinellaadm_bot?start=hell_s_paradise_jigokuraku",
+    "link_direto": ""
+  },
+  "23629": {
+    "id": 23629,
+    "nome": "Wind Breaker",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=wind_breaker",
     "link_direto": ""
   },
   "23630": {
@@ -1713,10 +1499,46 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=takt_op_destiny",
     "link_direto": ""
   },
+  "23632": {
+    "id": 23632,
+    "nome": "Fire Force (Enen no Shouboutai)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fire_force_enen_no_shouboutai",
+    "link_direto": ""
+  },
+  "23633": {
+    "id": 23633,
+    "nome": "Death Note - Série 2006",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=death_note_s_rie_2006",
+    "link_direto": ""
+  },
+  "23634": {
+    "id": 23634,
+    "nome": "Beyblade dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_dublado",
+    "link_direto": ""
+  },
+  "23635": {
+    "id": 23635,
+    "nome": "Kimi wa Meido-sama.",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kimi_wa_meido_sama",
+    "link_direto": ""
+  },
   "23636": {
     "id": 23636,
     "nome": "Sōsō no Frieren",
     "link_bot": "https://t.me/Quinellaadm_bot?start=s_s_no_frieren",
+    "link_direto": ""
+  },
+  "23637": {
+    "id": 23637,
+    "nome": "Tokyo Revengers Seiya Kessen-hen Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_revengers_seiya_kessen_hen_dublado",
+    "link_direto": ""
+  },
+  "23638": {
+    "id": 23638,
+    "nome": "Re:Zero",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=re_zero",
     "link_direto": ""
   },
   "23639": {
@@ -1725,10 +1547,52 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=shinka_no_mi",
     "link_direto": ""
   },
+  "23640": {
+    "id": 23640,
+    "nome": "Barom One",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=barom_one",
+    "link_direto": ""
+  },
+  "23641": {
+    "id": 23641,
+    "nome": "Akashic Records of Bastard Magical Instructor",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=akashic_records_of_bastard_magical_instructor",
+    "link_direto": ""
+  },
   "23642": {
     "id": 23642,
     "nome": "Fena: Pirate Princess / Fena: Princesa Pirata",
     "link_bot": "https://t.me/Quinellaadm_bot?start=fena_pirate_princess_fena_princesa_pirata",
+    "link_direto": ""
+  },
+  "23643": {
+    "id": 23643,
+    "nome": "Attack on Titan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=attack_on_titan",
+    "link_direto": ""
+  },
+  "23644": {
+    "id": 23644,
+    "nome": "Youjo senki",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=youjo_senki",
+    "link_direto": ""
+  },
+  "23645": {
+    "id": 23645,
+    "nome": "Mob Psycho 100 Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=mob_psycho_100_dublado",
+    "link_direto": ""
+  },
+  "23646": {
+    "id": 23646,
+    "nome": "Arcane",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=arcane",
+    "link_direto": ""
+  },
+  "23647": {
+    "id": 23647,
+    "nome": "Hataraku Maou-sama",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=hataraku_maou_sama",
     "link_direto": ""
   },
   "23648": {
@@ -1737,15 +1601,29 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=tatoeba_the_last_dungeon",
     "link_direto": ""
   },
+  "23649": {
+    "id": 23649,
+    "nome": "Tokyo Ghoul",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_ghoul",
+    "link_direto": ""
+  },
+  "23650": {
+    "id": 23650,
+    "nome": "A.I.C.O Incarnation",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=a_i_c_o_incarnation",
+    "link_direto": ""
+  },
+  "23651": {
+    "id": 23651,
+    "nome": "Kingdom",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kingdom",
+    "link_direto": ""
+  },
   "23652": {
     "id": 23652,
     "nome": "A Lenda de Vox Machina - 2022",
     "link_bot": "https://t.me/Quinellaadm_bot?start=a_lenda_de_vox_machina_2022",
-    "link_direto": "",
-    "verificacao": {
-      "status": "erro",
-      "titulos": {}
-    }
+    "link_direto": ""
   },
   "23653": {
     "id": 23653,
@@ -1769,15 +1647,13 @@
     "id": 23656,
     "nome": "A3! Season Spring & Summer",
     "link_bot": "https://t.me/Quinellaadm_bot?start=a3_season_spring_summer",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "A3! SEASON SPRING ＆ SUMMER",
-        "english": "A3! Season Spring & Summer",
-        "native": "A3! SEASON SPRING ＆ SUMMER"
-      }
-    }
+    "link_direto": ""
+  },
+  "23657": {
+    "id": 23657,
+    "nome": "Recovery of an MMO Junkie / Net Juu No Susume",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=recovery_of_an_mmo_junkie_net_juu_no_susume",
+    "link_direto": ""
   },
   "23658": {
     "id": 23658,
@@ -1789,6 +1665,18 @@
     "id": 23659,
     "nome": "Onix Equinox",
     "link_bot": "https://t.me/Quinellaadm_bot?start=onix_equinox",
+    "link_direto": ""
+  },
+  "23660": {
+    "id": 23660,
+    "nome": "Medabots (Dub) 1999",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=medabots_dub_1999",
+    "link_direto": ""
+  },
+  "23661": {
+    "id": 23661,
+    "nome": "Hungry Heart: Wild Striker",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=hungry_heart_wild_striker",
     "link_direto": ""
   },
   "23662": {
@@ -1803,25 +1691,95 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=viewtiful_joe",
     "link_direto": ""
   },
+  "23664": {
+    "id": 23664,
+    "nome": "Fate/Apocrypha || Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_apocrypha_dublado",
+    "link_direto": ""
+  },
+  "23665": {
+    "id": 23665,
+    "nome": "Dead Fantasy 2007",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dead_fantasy_2007",
+    "link_direto": ""
+  },
+  "23666": {
+    "id": 23666,
+    "nome": "junji ito Collection",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=junji_ito_collection",
+    "link_direto": ""
+  },
+  "23667": {
+    "id": 23667,
+    "nome": "Haikyuu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=haikyuu",
+    "link_direto": ""
+  },
+  "23668": {
+    "id": 23668,
+    "nome": "Caligula",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=caligula",
+    "link_direto": ""
+  },
+  "23669": {
+    "id": 23669,
+    "nome": "Gankutsuou: O Conde de Monte Cristo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=gankutsuou_o_conde_de_monte_cristo",
+    "link_direto": ""
+  },
+  "23670": {
+    "id": 23670,
+    "nome": "Dear Boys",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dear_boys",
+    "link_direto": ""
+  },
   "23671": {
     "id": 23671,
     "nome": "Nanbaka",
     "link_bot": "https://t.me/Quinellaadm_bot?start=nanbaka",
     "link_direto": ""
   },
+  "23672": {
+    "id": 23672,
+    "nome": "Anima Yell!",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=anima_yell",
+    "link_direto": ""
+  },
+  "23673": {
+    "id": 23673,
+    "nome": "No Game No Life ♟️",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=no_game_no_life",
+    "link_direto": ""
+  },
+  "23674": {
+    "id": 23674,
+    "nome": "Comando das criaturas",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=comando_das_criaturas",
+    "link_direto": ""
+  },
+  "23675": {
+    "id": 23675,
+    "nome": "Lego Ninjago: Mestres do Spinjitzu 2011",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_ninjago_mestres_do_spinjitzu_2011",
+    "link_direto": ""
+  },
+  "23676": {
+    "id": 23676,
+    "nome": "Tokyo Revengers (L)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_revengers_l",
+    "link_direto": ""
+  },
   "23677": {
     "id": 23677,
     "nome": "Black butler",
     "link_bot": "https://t.me/Quinellaadm_bot?start=black_butler",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Kuroshitsuji",
-        "english": "Black Butler",
-        "native": "黒執事"
-      }
-    }
+    "link_direto": ""
+  },
+  "23678": {
+    "id": 23678,
+    "nome": "Dragon Age: Absolvição",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_age_absolvi_o",
+    "link_direto": ""
   },
   "23679": {
     "id": 23679,
@@ -1829,10 +1787,46 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=kamisama_hajimemashita",
     "link_direto": ""
   },
+  "23680": {
+    "id": 23680,
+    "nome": "Vinland Saga Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=vinland_saga_dublado",
+    "link_direto": ""
+  },
+  "23681": {
+    "id": 23681,
+    "nome": "The Misfit of Demon King Academy",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=the_misfit_of_demon_king_academy",
+    "link_direto": ""
+  },
+  "23682": {
+    "id": 23682,
+    "nome": "Monster",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=monster",
+    "link_direto": ""
+  },
   "23683": {
     "id": 23683,
     "nome": "She-Ra A Princesa do Poder",
     "link_bot": "https://t.me/Quinellaadm_bot?start=she_ra_a_princesa_do_poder",
+    "link_direto": ""
+  },
+  "23684": {
+    "id": 23684,
+    "nome": "Baki: O Campeão",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=baki_o_campe_o",
+    "link_direto": ""
+  },
+  "23685": {
+    "id": 23685,
+    "nome": "black Lagoon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=black_lagoon",
+    "link_direto": ""
+  },
+  "23686": {
+    "id": 23686,
+    "nome": "Ashita no Nadja",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=ashita_no_nadja",
     "link_direto": ""
   },
   "23687": {
@@ -1853,10 +1847,46 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=hoshi_furu_oukoku_no_nina",
     "link_direto": ""
   },
+  "23690": {
+    "id": 23690,
+    "nome": "Shangri-La Frontier",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shangri_la_frontier",
+    "link_direto": ""
+  },
+  "23691": {
+    "id": 23691,
+    "nome": "Cuphead a Série",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=cuphead_a_s_rie",
+    "link_direto": ""
+  },
+  "23692": {
+    "id": 23692,
+    "nome": "Akudama Drive",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=akudama_drive",
+    "link_direto": ""
+  },
+  "23693": {
+    "id": 23693,
+    "nome": "I Parry Everything",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=i_parry_everything",
+    "link_direto": ""
+  },
   "23694": {
     "id": 23694,
     "nome": "Radiant",
     "link_bot": "https://t.me/Quinellaadm_bot?start=radiant",
+    "link_direto": ""
+  },
+  "23695": {
+    "id": 23695,
+    "nome": "LEGO Star Wars: All-Stars Lego Star Wars: All-Stars",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_all_stars_lego_star_wars_all_stars",
+    "link_direto": ""
+  },
+  "23696": {
+    "id": 23696,
+    "nome": "Star Wars - Histórias dos Jedi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=star_wars_hist_rias_dos_jedi",
     "link_direto": ""
   },
   "23697": {
@@ -1865,10 +1895,52 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=junji_ito_hist_rias_macabras_do_jap_o",
     "link_direto": ""
   },
+  "23698": {
+    "id": 23698,
+    "nome": "Sinbad no Bouken / Magi As Aventuras de Sinbad",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sinbad_no_bouken_magi_as_aventuras_de_sinbad",
+    "link_direto": ""
+  },
+  "23699": {
+    "id": 23699,
+    "nome": "Mashle: Magic and Muscles",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=mashle_magic_and_muscles",
+    "link_direto": ""
+  },
+  "23700": {
+    "id": 23700,
+    "nome": "Solo leveling",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=solo_leveling",
+    "link_direto": ""
+  },
+  "23701": {
+    "id": 23701,
+    "nome": "Natsume Yuujinchou Shichi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=natsume_yuujinchou_shichi",
+    "link_direto": ""
+  },
+  "23703": {
+    "id": 23703,
+    "nome": "Ninja kamui",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=ninja_kamui",
+    "link_direto": ""
+  },
+  "23708": {
+    "id": 23708,
+    "nome": "Berserk: O Arco da Era de Ouro",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=berserk_o_arco_da_era_de_ouro",
+    "link_direto": ""
+  },
   "23709": {
     "id": 23709,
     "nome": "To Be Hero X Tu Bian Yingxiong X (Herói Mutante X)",
     "link_bot": "https://t.me/Quinellaadm_bot?start=to_be_hero_x_tu_bian_yingxiong_x_her_i_mutante_x",
+    "link_direto": ""
+  },
+  "23710": {
+    "id": 23710,
+    "nome": "Mashle Shinkakusha Kouho Senbatsu Shiken-hen Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=mashle_shinkakusha_kouho_senbatsu_shiken_hen_dublado",
     "link_direto": ""
   },
   "23711": {
@@ -1883,10 +1955,28 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=suicide_squad_isekai",
     "link_direto": ""
   },
+  "23713": {
+    "id": 23713,
+    "nome": "Sonic Underground - 1999",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sonic_underground_1999",
+    "link_direto": ""
+  },
   "23714": {
     "id": 23714,
     "nome": "Last Man / Lastman",
     "link_bot": "https://t.me/Quinellaadm_bot?start=last_man_lastman",
+    "link_direto": ""
+  },
+  "23715": {
+    "id": 23715,
+    "nome": "Dororo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dororo",
+    "link_direto": ""
+  },
+  "23716": {
+    "id": 23716,
+    "nome": "Sword Art Online Alternative: Gun Gale Online",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sword_art_online_alternative_gun_gale_online",
     "link_direto": ""
   },
   "23717": {
@@ -1895,33 +1985,35 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=serial_experiments_lain",
     "link_direto": ""
   },
+  "23718": {
+    "id": 23718,
+    "nome": "Witch Watch",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=witch_watch",
+    "link_direto": ""
+  },
+  "23719": {
+    "id": 23719,
+    "nome": "samurai champloo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=samurai_champloo",
+    "link_direto": ""
+  },
+  "23720": {
+    "id": 23720,
+    "nome": "ID: Invaded",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=id_invaded",
+    "link_direto": ""
+  },
   "23721": {
     "id": 23721,
     "nome": "Cowboy Bebop (Dub)",
     "link_bot": "https://t.me/Quinellaadm_bot?start=cowboy_bebop_dub",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Cowboy Bebop",
-        "english": "Cowboy Bebop",
-        "native": "カウボーイビバップ"
-      }
-    }
+    "link_direto": ""
   },
   "23722": {
     "id": 23722,
     "nome": "Bakumatsu Rock / Samurai Jam Bakumatsu Rock",
     "link_bot": "https://t.me/Quinellaadm_bot?start=bakumatsu_rock_samurai_jam_bakumatsu_rock",
-    "link_direto": "",
-    "verificacao": {
-      "status": "ok",
-      "titulos": {
-        "romaji": "Bakumatsu Rock",
-        "english": "Samurai Jam-Bakumatsu Rock",
-        "native": "幕末Rock"
-      }
-    }
+    "link_direto": ""
   },
   "23723": {
     "id": 23723,
@@ -1953,10 +2045,100 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=gintama",
     "link_direto": ""
   },
+  "23728": {
+    "id": 23728,
+    "nome": "Busamen Gachi Fighter / Uglymug, Epicfighter",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=busamen_gachi_fighter_uglymug_epicfighter",
+    "link_direto": ""
+  },
+  "23729": {
+    "id": 23729,
+    "nome": "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=zom_100_zombie_ni_naru_made_ni_shitai_100_no_koto",
+    "link_direto": ""
+  },
+  "23730": {
+    "id": 23730,
+    "nome": "Another",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=another",
+    "link_direto": ""
+  },
+  "23731": {
+    "id": 23731,
+    "nome": "Captain Tsubasa",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=captain_tsubasa",
+    "link_direto": ""
+  },
+  "23732": {
+    "id": 23732,
+    "nome": "Fate / EXTRA Last Encore || Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_extra_last_encore_dublado",
+    "link_direto": ""
+  },
   "23736": {
     "id": 23736,
     "nome": "Mirai Nikki",
     "link_bot": "https://t.me/Quinellaadm_bot?start=mirai_nikki",
+    "link_direto": ""
+  },
+  "23737": {
+    "id": 23737,
+    "nome": "BLACK TORCH",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=black_torch",
+    "link_direto": ""
+  },
+  "23738": {
+    "id": 23738,
+    "nome": "KANAN-SAMA WA AKUMADE CHOROI",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kanan_sama_wa_akumade_choroi",
+    "link_direto": ""
+  },
+  "23739": {
+    "id": 23739,
+    "nome": "FATE/STRANGE FAKE",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fate_strange_fake",
+    "link_direto": ""
+  },
+  "23740": {
+    "id": 23740,
+    "nome": "THE DARWIN INCIDENT",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=the_darwin_incident",
+    "link_direto": ""
+  },
+  "23741": {
+    "id": 23741,
+    "nome": "KAORU HANA WA RIN TO SAKU",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kaoru_hana_wa_rin_to_saku",
+    "link_direto": ""
+  },
+  "23742": {
+    "id": 23742,
+    "nome": "KOWLOON GENERIC ROMANCE",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kowloon_generic_romance",
+    "link_direto": ""
+  },
+  "23743": {
+    "id": 23743,
+    "nome": "SAKAMOTO DAYS",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sakamoto_days",
+    "link_direto": ""
+  },
+  "23744": {
+    "id": 23744,
+    "nome": "SENTENCED TO BE A HERO",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sentenced_to_be_a_hero",
+    "link_direto": ""
+  },
+  "23745": {
+    "id": 23745,
+    "nome": "LAZARUS",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lazarus",
+    "link_direto": ""
+  },
+  "23746": {
+    "id": 23746,
+    "nome": "PLEASE PUT THEM ON, TAKAMINE-SAN",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=please_put_them_on_takamine_san",
     "link_direto": ""
   },
   "23747": {
@@ -1965,28 +2147,58 @@
     "link_bot": "https://t.me/Quinellaadm_bot?start=sanda",
     "link_direto": ""
   },
-  "27507": {
-    "id": 27507,
-    "nome": "Tartarugas Ninjas Adolescentes Mutantes",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=tartarugas_ninjas_adolescentes_mutantes",
+  "23748": {
+    "id": 23748,
+    "nome": "TOUGEN ANKI",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tougen_anki",
     "link_direto": ""
   },
-  "27816": {
-    "id": 27816,
-    "nome": "Overgeared",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=overgeared",
+  "23749": {
+    "id": 23749,
+    "nome": "Rooster Fighter",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=rooster_fighter",
     "link_direto": ""
   },
-  "264": {
-    "id": 264,
-    "nome": "Saikano / Saishuu Heiki Kanojo",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=saikano_saishuu_heiki_kanojo",
+  "23751": {
+    "id": 23751,
+    "nome": "Gakkougurashi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=gakkougurashi",
     "link_direto": ""
   },
-  "23703": {
-    "id": 23703,
-    "nome": "Ninja kamui",
-    "link_bot": "https://t.me/Quinellaadm_bot?start=ninja_kamui",
+  "23752": {
+    "id": 23752,
+    "nome": "Daemons of the Shadow Realm / Yomi no Tsugai",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=daemons_of_the_shadow_realm_yomi_no_tsugai",
+    "link_direto": ""
+  },
+  "23756": {
+    "id": 23756,
+    "nome": "Dan Da Dan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dan_da_dan",
+    "link_direto": ""
+  },
+  "23757": {
+    "id": 23757,
+    "nome": "Futurama",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=futurama",
+    "link_direto": ""
+  },
+  "23758": {
+    "id": 23758,
+    "nome": "JoJo's Bizarre Adventure",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=jojo_s_bizarre_adventure",
+    "link_direto": ""
+  },
+  "23759": {
+    "id": 23759,
+    "nome": "Boruto: Naruto next Generations",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=boruto_naruto_next_generations",
+    "link_direto": ""
+  },
+  "23760": {
+    "id": 23760,
+    "nome": "Demon Slayer / Kimetsu no Yaiba",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=demon_slayer_kimetsu_no_yaiba",
     "link_direto": ""
   },
   "23763": {
@@ -2000,5 +2212,752 @@
     "nome": "Classroom of the elite",
     "link_bot": "https://t.me/Quinellaadm_bot?start=classroom_of_the_elite",
     "link_direto": ""
-  }
+  },
+  "23807": {
+    "id": 23807,
+    "nome": "Shinryaku! Ika Musume",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shinryaku_ika_musume",
+    "link_direto": ""
+  },
+  "23808": {
+    "id": 23808,
+    "nome": "Azur Lane",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=azur_lane",
+    "link_direto": ""
+  },
+  "23809": {
+    "id": 23809,
+    "nome": "Tomo-chan wa Onnanoko! Tomo-chan Is a Girl!",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tomo_chan_wa_onnanoko_tomo_chan_is_a_girl",
+    "link_direto": ""
+  },
+  "23810": {
+    "id": 23810,
+    "nome": "🐴 BoJack Horseman",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=bojack_horseman",
+    "link_direto": ""
+  },
+  "23811": {
+    "id": 23811,
+    "nome": "Naruto Shippuden",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=naruto_shippuden",
+    "link_direto": ""
+  },
+  "23812": {
+    "id": 23812,
+    "nome": "Castlevania",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=castlevania",
+    "link_direto": ""
+  },
+  "23813": {
+    "id": 23813,
+    "nome": "Fullmetal Alchemist: Brotherhood",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fullmetal_alchemist_brotherhood",
+    "link_direto": ""
+  },
+  "23814": {
+    "id": 23814,
+    "nome": "Pokémon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=pok_mon",
+    "link_direto": ""
+  },
+  "23815": {
+    "id": 23815,
+    "nome": "Yu-Gi-Oh! - Completo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yu_gi_oh_completo",
+    "link_direto": ""
+  },
+  "23816": {
+    "id": 23816,
+    "nome": "Yasuke Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yasuke_dublado",
+    "link_direto": ""
+  },
+  "23817": {
+    "id": 23817,
+    "nome": "Kaijuu 8-gou Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kaijuu_8_gou_dublado",
+    "link_direto": ""
+  },
+  "23818": {
+    "id": 23818,
+    "nome": "Chainsaw Man",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=chainsaw_man",
+    "link_direto": ""
+  },
+  "23819": {
+    "id": 23819,
+    "nome": "Vandread dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=vandread_dublado",
+    "link_direto": ""
+  },
+  "23820": {
+    "id": 23820,
+    "nome": "Platinum End",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=platinum_end",
+    "link_direto": ""
+  },
+  "23821": {
+    "id": 23821,
+    "nome": "Dragon Ball GT",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_gt",
+    "link_direto": ""
+  },
+  "23822": {
+    "id": 23822,
+    "nome": "Cyberpunk: Mercenários",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=cyberpunk_mercen_rios",
+    "link_direto": ""
+  },
+  "23823": {
+    "id": 23823,
+    "nome": "Neon Genesis Evangelion (1995)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=neon_genesis_evangelion_1995",
+    "link_direto": ""
+  },
+  "23824": {
+    "id": 23824,
+    "nome": "Shaman King",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shaman_king",
+    "link_direto": ""
+  },
+  "23825": {
+    "id": 23825,
+    "nome": "Nanatsu no Taizai / Seven Deadly Sins / Os Sete Pecados Capitais",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=nanatsu_no_taizai_seven_deadly_sins_os_sete_pecados_capitais",
+    "link_direto": ""
+  },
+  "23826": {
+    "id": 23826,
+    "nome": "As Aventuras de Jack Chan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=as_aventuras_de_jack_chan",
+    "link_direto": ""
+  },
+  "23827": {
+    "id": 23827,
+    "nome": "My Hero Academia Boku no Hero Academia",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=my_hero_academia_boku_no_hero_academia",
+    "link_direto": ""
+  },
+  "23828": {
+    "id": 23828,
+    "nome": "Dragon Ball Daima (L)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_daima_l",
+    "link_direto": ""
+  },
+  "23829": {
+    "id": 23829,
+    "nome": "Digimon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=digimon",
+    "link_direto": ""
+  },
+  "23830": {
+    "id": 23830,
+    "nome": "Sekai Saikou no Ansatsusha",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sekai_saikou_no_ansatsusha",
+    "link_direto": ""
+  },
+  "23831": {
+    "id": 23831,
+    "nome": "Mieruko-chan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=mieruko_chan",
+    "link_direto": ""
+  },
+  "23832": {
+    "id": 23832,
+    "nome": "Demon Lord Dante dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=demon_lord_dante_dublado",
+    "link_direto": ""
+  },
+  "23833": {
+    "id": 23833,
+    "nome": "Fumetsu no anata e",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fumetsu_no_anata_e",
+    "link_direto": ""
+  },
+  "23834": {
+    "id": 23834,
+    "nome": "2.5-jigen no Ririsa / Ririsa, Uma Garota em 2.5D",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=2_5_jigen_no_ririsa_ririsa_uma_garota_em_2_5d",
+    "link_direto": ""
+  },
+  "23835": {
+    "id": 23835,
+    "nome": "Ajin (Dub) 2016",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=ajin_dub_2016",
+    "link_direto": ""
+  },
+  "23836": {
+    "id": 23836,
+    "nome": "Sakura Card Captors (1998)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=sakura_card_captors_1998",
+    "link_direto": ""
+  },
+  "23837": {
+    "id": 23837,
+    "nome": "Kobayashi-san Chi no Maid Dragon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kobayashi_san_chi_no_maid_dragon",
+    "link_direto": ""
+  },
+  "23838": {
+    "id": 23838,
+    "nome": "Yamada-kun to 7-nin no Majo Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yamada_kun_to_7_nin_no_majo_dublado",
+    "link_direto": ""
+  },
+  "23839": {
+    "id": 23839,
+    "nome": "Fairy Tail Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fairy_tail_dublado",
+    "link_direto": ""
+  },
+  "23840": {
+    "id": 23840,
+    "nome": "TENSEI SHITARA SLIME DATTA KEN",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tensei_shitara_slime_datta_ken",
+    "link_direto": ""
+  },
+  "23841": {
+    "id": 23841,
+    "nome": "Primal",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=primal",
+    "link_direto": ""
+  },
+  "23842": {
+    "id": 23842,
+    "nome": "Solo Leveling: Arise from the Shadow",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=solo_leveling_arise_from_the_shadow",
+    "link_direto": ""
+  },
+  "23843": {
+    "id": 23843,
+    "nome": "Kimetsu no Yaiba Yuukaku-hen",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kimetsu_no_yaiba_yuukaku_hen",
+    "link_direto": ""
+  },
+  "23844": {
+    "id": 23844,
+    "nome": "Brave 10 Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=brave_10_dublado",
+    "link_direto": ""
+  },
+  "23845": {
+    "id": 23845,
+    "nome": "the twelve kingdoms",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=the_twelve_kingdoms",
+    "link_direto": ""
+  },
+  "23846": {
+    "id": 23846,
+    "nome": "Violet Evergarden",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=violet_evergarden",
+    "link_direto": ""
+  },
+  "23847": {
+    "id": 23847,
+    "nome": "Akame ga kill",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=akame_ga_kill",
+    "link_direto": ""
+  },
+  "23848": {
+    "id": 23848,
+    "nome": "NieRAutomata Ver1.1a Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=nierautomata_ver1_1a_dublado",
+    "link_direto": ""
+  },
+  "23849": {
+    "id": 23849,
+    "nome": "Thundercats",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=thundercats",
+    "link_direto": ""
+  },
+  "23850": {
+    "id": 23850,
+    "nome": "Arifureta Sekai Saikyou",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=arifureta_sekai_saikyou",
+    "link_direto": ""
+  },
+  "23851": {
+    "id": 23851,
+    "nome": "Diabolik Lovers",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=diabolik_lovers",
+    "link_direto": ""
+  },
+  "23852": {
+    "id": 23852,
+    "nome": "Re monster",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=re_monster",
+    "link_direto": ""
+  },
+  "23853": {
+    "id": 23853,
+    "nome": "Dungeon Meshi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dungeon_meshi",
+    "link_direto": ""
+  },
+  "23854": {
+    "id": 23854,
+    "nome": "Invencível Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=invenc_vel_dublado",
+    "link_direto": ""
+  },
+  "23855": {
+    "id": 23855,
+    "nome": "Bleach",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=bleach",
+    "link_direto": ""
+  },
+  "23856": {
+    "id": 23856,
+    "nome": "Gantz Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=gantz_dublado",
+    "link_direto": ""
+  },
+  "23857": {
+    "id": 23857,
+    "nome": "Super CUB - 2020",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=super_cub_2020",
+    "link_direto": ""
+  },
+  "23858": {
+    "id": 23858,
+    "nome": "Tokyo Revengers Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_revengers_dublado",
+    "link_direto": ""
+  },
+  "23859": {
+    "id": 23859,
+    "nome": "Kono Subarashii Sekai ni Shukufuku wo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kono_subarashii_sekai_ni_shukufuku_wo",
+    "link_direto": ""
+  },
+  "23860": {
+    "id": 23860,
+    "nome": "Darling in the franxx",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=darling_in_the_franxx",
+    "link_direto": ""
+  },
+  "23861": {
+    "id": 23861,
+    "nome": "Claymore",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=claymore",
+    "link_direto": ""
+  },
+  "23862": {
+    "id": 23862,
+    "nome": "Rave Master",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=rave_master",
+    "link_direto": ""
+  },
+  "23863": {
+    "id": 23863,
+    "nome": "Solo Leveling (Ore dake Level Up na Ken)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=solo_leveling_ore_dake_level_up_na_ken",
+    "link_direto": ""
+  },
+  "23864": {
+    "id": 23864,
+    "nome": "BEYBLADE - Metal Fusion 2009",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_metal_fusion_2009",
+    "link_direto": ""
+  },
+  "23865": {
+    "id": 23865,
+    "nome": "Pica Pau 1940 - 1972",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=pica_pau_1940_1972",
+    "link_direto": ""
+  },
+  "23866": {
+    "id": 23866,
+    "nome": "Kimi wa Meido-sama.",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kimi_wa_meido_sama",
+    "link_direto": ""
+  },
+  "23867": {
+    "id": 23867,
+    "nome": "Barom One",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=barom_one",
+    "link_direto": ""
+  },
+  "23868": {
+    "id": 23868,
+    "nome": "Beyblade dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=beyblade_dublado",
+    "link_direto": ""
+  },
+  "23869": {
+    "id": 23869,
+    "nome": "Youjo senki",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=youjo_senki",
+    "link_direto": ""
+  },
+  "23870": {
+    "id": 23870,
+    "nome": "Buttobi!! CPU",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=buttobi_cpu",
+    "link_direto": ""
+  },
+  "23871": {
+    "id": 23871,
+    "nome": "Street Fighter II V Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=street_fighter_ii_v_dublado",
+    "link_direto": ""
+  },
+  "23873": {
+    "id": 23873,
+    "nome": "Dragon ball Z",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_z",
+    "link_direto": ""
+  },
+  "23874": {
+    "id": 23874,
+    "nome": "Cowboy Bebop",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=cowboy_bebop",
+    "link_direto": ""
+  },
+  "23875": {
+    "id": 23875,
+    "nome": "Hataraku Maou-sama",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=hataraku_maou_sama",
+    "link_direto": ""
+  },
+  "23876": {
+    "id": 23876,
+    "nome": "LEGO Star Wars: As Aventuras dos Freemaker / LEGO Star Wars: The Freemaker Adventures Lego Star Wars: As Aventuras dos Freemaker",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_star_wars_as_aventuras_dos_freemaker_lego_star_wars_the_freemaker_adventures_lego_star_wars_as_aventuras_dos_freemaker",
+    "link_direto": ""
+  },
+  "23877": {
+    "id": 23877,
+    "nome": "Akashic Records of Bastard Magical Instructor",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=akashic_records_of_bastard_magical_instructor",
+    "link_direto": ""
+  },
+  "23878": {
+    "id": 23878,
+    "nome": "Dragon Ball Super Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_ball_super_dublado",
+    "link_direto": ""
+  },
+  "23879": {
+    "id": 23879,
+    "nome": "Fena: Pirate Princess / Fena: Princesa Pirata",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fena_pirate_princess_fena_princesa_pirata",
+    "link_direto": ""
+  },
+  "23880": {
+    "id": 23880,
+    "nome": "Big Mouth",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=big_mouth",
+    "link_direto": ""
+  },
+  "23881": {
+    "id": 23881,
+    "nome": "Death Note - Série 2006",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=death_note_s_rie_2006",
+    "link_direto": ""
+  },
+  "23882": {
+    "id": 23882,
+    "nome": "Arcane",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=arcane",
+    "link_direto": ""
+  },
+  "23885": {
+    "id": 23885,
+    "nome": "Spy × Family",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=spy_family",
+    "link_direto": ""
+  },
+  "23886": {
+    "id": 23886,
+    "nome": "Jujutsu Kaisen",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=jujutsu_kaisen",
+    "link_direto": ""
+  },
+  "23887": {
+    "id": 23887,
+    "nome": "One Punch Man",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=one_punch_man",
+    "link_direto": ""
+  },
+  "23888": {
+    "id": 23888,
+    "nome": "One piece",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=one_piece",
+    "link_direto": ""
+  },
+  "23889": {
+    "id": 23889,
+    "nome": "Kaleido Star",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kaleido_star",
+    "link_direto": ""
+  },
+  "23890": {
+    "id": 23890,
+    "nome": "Tenchi Muyo! (Tenchi Universe)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tenchi_muyo_tenchi_universe",
+    "link_direto": ""
+  },
+  "23891": {
+    "id": 23891,
+    "nome": "LEGO Elves - Segredos de Elvendale",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=lego_elves_segredos_de_elvendale",
+    "link_direto": ""
+  },
+  "23892": {
+    "id": 23892,
+    "nome": "Starmyu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=starmyu",
+    "link_direto": ""
+  },
+  "23893": {
+    "id": 23893,
+    "nome": "Os Cavaleiros do Zodíaco: The Lost Canvas",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=os_cavaleiros_do_zod_aco_the_lost_canvas",
+    "link_direto": ""
+  },
+  "23894": {
+    "id": 23894,
+    "nome": "TENSEI SHITARA SLIME DATTA KEN - OVA",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tensei_shitara_slime_datta_ken_ova",
+    "link_direto": ""
+  },
+  "23895": {
+    "id": 23895,
+    "nome": "Slime Taoshite 300-nen",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=slime_taoshite_300_nen",
+    "link_direto": ""
+  },
+  "23896": {
+    "id": 23896,
+    "nome": "OverLord",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=overlord",
+    "link_direto": ""
+  },
+  "23897": {
+    "id": 23897,
+    "nome": "Wind Breaker",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=wind_breaker",
+    "link_direto": ""
+  },
+  "23898": {
+    "id": 23898,
+    "nome": "Hell's Paradise: Jigokuraku",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=hell_s_paradise_jigokuraku",
+    "link_direto": ""
+  },
+  "23899": {
+    "id": 23899,
+    "nome": "Takt Op. Destiny",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=takt_op_destiny",
+    "link_direto": ""
+  },
+  "23900": {
+    "id": 23900,
+    "nome": "Koro-sensei Quest! / Koro Sensei Quest!",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=koro_sensei_quest_koro_sensei_quest",
+    "link_direto": ""
+  },
+  "23901": {
+    "id": 23901,
+    "nome": "Fire Force (Enen no Shouboutai)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=fire_force_enen_no_shouboutai",
+    "link_direto": ""
+  },
+  "23902": {
+    "id": 23902,
+    "nome": "Sōsō no Frieren",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=s_s_no_frieren",
+    "link_direto": ""
+  },
+  "23903": {
+    "id": 23903,
+    "nome": "Tokyo Revengers Seiya Kessen-hen Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_revengers_seiya_kessen_hen_dublado",
+    "link_direto": ""
+  },
+  "23904": {
+    "id": 23904,
+    "nome": "Re:Zero",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=re_zero",
+    "link_direto": ""
+  },
+  "23905": {
+    "id": 23905,
+    "nome": "Shinka no mi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=shinka_no_mi",
+    "link_direto": ""
+  },
+  "23906": {
+    "id": 23906,
+    "nome": "Attack on Titan",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=attack_on_titan",
+    "link_direto": ""
+  },
+  "23907": {
+    "id": 23907,
+    "nome": "Mob Psycho 100 Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=mob_psycho_100_dublado",
+    "link_direto": ""
+  },
+  "23908": {
+    "id": 23908,
+    "nome": "tatoeba the last dungeon",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tatoeba_the_last_dungeon",
+    "link_direto": ""
+  },
+  "23909": {
+    "id": 23909,
+    "nome": "Tokyo Ghoul",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tokyo_ghoul",
+    "link_direto": ""
+  },
+  "23910": {
+    "id": 23910,
+    "nome": "A.I.C.O Incarnation",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=a_i_c_o_incarnation",
+    "link_direto": ""
+  },
+  "23911": {
+    "id": 23911,
+    "nome": "Kimetsu no Yaiba Hashira Geiko-hen Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kimetsu_no_yaiba_hashira_geiko_hen_dublado",
+    "link_direto": ""
+  },
+  "23912": {
+    "id": 23912,
+    "nome": "Futari Wa Precure! | 1ª Temporada | 2004-2005.",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=futari_wa_precure_1_temporada_2004_2005",
+    "link_direto": ""
+  },
+  "23913": {
+    "id": 23913,
+    "nome": "Yubisaki to Renren/A Sign of Affection",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yubisaki_to_renren_a_sign_of_affection",
+    "link_direto": ""
+  },
+  "23914": {
+    "id": 23914,
+    "nome": "Wakfu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=wakfu",
+    "link_direto": ""
+  },
+  "23915": {
+    "id": 23915,
+    "nome": "Pet",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=pet",
+    "link_direto": ""
+  },
+  "23916": {
+    "id": 23916,
+    "nome": "Black clover",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=black_clover",
+    "link_direto": ""
+  },
+  "23917": {
+    "id": 23917,
+    "nome": "Saikano / Saishuu Heiki Kanojo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=saikano_saishuu_heiki_kanojo",
+    "link_direto": ""
+  },
+  "23918": {
+    "id": 23918,
+    "nome": "Record of Ragnarok / Shuumatsu no Walküre",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=record_of_ragnarok_shuumatsu_no_walk_re",
+    "link_direto": ""
+  },
+  "23919": {
+    "id": 23919,
+    "nome": "Witch Hat Atelier",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=witch_hat_atelier",
+    "link_direto": ""
+  },
+  "23920": {
+    "id": 23920,
+    "nome": "Godzilla: Singular Point",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=godzilla_singular_point",
+    "link_direto": ""
+  },
+  "23921": {
+    "id": 23921,
+    "nome": "Yumemiru Danshi",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yumemiru_danshi",
+    "link_direto": ""
+  },
+  "23922": {
+    "id": 23922,
+    "nome": "Yu Yu Hakusho",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=yu_yu_hakusho",
+    "link_direto": ""
+  },
+  "23923": {
+    "id": 23923,
+    "nome": "Berserk Ougon Jidai-hen – Memorial Edition Dublado",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=berserk_ougon_jidai_hen_memorial_edition_dublado",
+    "link_direto": ""
+  },
+  "23924": {
+    "id": 23924,
+    "nome": "Dragon Raja -The Blazing Dawn- Long Zu (Raça dos Dragões)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=dragon_raja_the_blazing_dawn_long_zu_ra_a_dos_drag_es",
+    "link_direto": ""
+  },
+  "23925": {
+    "id": 23925,
+    "nome": "Teekyuu / Teekyu",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=teekyuu_teekyu",
+    "link_direto": ""
+  },
+  "23926": {
+    "id": 23926,
+    "nome": "Noragami",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=noragami",
+    "link_direto": ""
+  },
+  "23927": {
+    "id": 23927,
+    "nome": "Kekkai Sensen (Blood Blockade Battlefront)",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=kekkai_sensen_blood_blockade_battlefront",
+    "link_direto": ""
+  },
+  "23928": {
+    "id": 23928,
+    "nome": "Super Campeões",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=super_campe_es",
+    "link_direto": ""
+  },
+  "23929": {
+    "id": 23929,
+    "nome": "Wonder Egg Priority",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=wonder_egg_priority",
+    "link_direto": ""
+  },
+  "23930": {
+    "id": 23930,
+    "nome": "Meu Casamento Feliz",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=meu_casamento_feliz",
+    "link_direto": ""
+  },
+  "27507": {
+    "id": 27507,
+    "nome": "Tartarugas Ninjas Adolescentes Mutantes",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=tartarugas_ninjas_adolescentes_mutantes",
+    "link_direto": ""
+  },
+  "27641": {
+    "id": 27641,
+    "nome": "Black Clover",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=black_clover",
+    "link_direto": ""
+  },
+  "27816": {
+    "id": 27816,
+    "nome": "Overgeared",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=overgeared",
+    "link_direto": ""
+  },
+  "_paginas": [
+    "Lista-de-Animes---Parte-2-01-01"
+  ]
 }
