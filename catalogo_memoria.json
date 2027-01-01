@@ -1976,5 +1976,29 @@
     "nome": "Overgeared",
     "link_bot": "https://t.me/Quinellaadm_bot?start=overgeared",
     "link_direto": ""
+  },
+  "264": {
+    "id": 264,
+    "nome": "Saikano / Saishuu Heiki Kanojo",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=saikano_saishuu_heiki_kanojo",
+    "link_direto": ""
+  },
+  "23703": {
+    "id": 23703,
+    "nome": "Ninja kamui",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=ninja_kamui",
+    "link_direto": ""
+  },
+  "23763": {
+    "id": 23763,
+    "nome": "My Status as an Assassin Obviously",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=my_status_as_an_assassin_obviously",
+    "link_direto": ""
+  },
+  "23777": {
+    "id": 23777,
+    "nome": "Classroom of the elite",
+    "link_bot": "https://t.me/Quinellaadm_bot?start=classroom_of_the_elite",
+    "link_direto": ""
   }
 }
