@@ -116,14 +116,37 @@ async def main():
         print(f"Grupo encontrado: {chat_obj.title}")
         peer = await app.resolve_peer(chat_obj.id)
         
-        # get_forum_topics pagina sozinho; a paginacao manual antiga
-        # parava em 201 de 493 topicos.
+        # Paginacao manual da API crua, deduplicando por id e parando
+        # so quando alcancar o total oficial ou nao vier nada novo.
         todos_topicos = []
         vistos_ids = set()
-        async for topic in app.get_forum_topics(chat_obj.id):
-            if topic.id not in vistos_ids:
-                vistos_ids.add(topic.id)
-                todos_topicos.append(topic)
+        offset_date = offset_id = offset_topic_id = 0
+        total_oficial = None
+        while True:
+            res = await app.invoke(
+                functions.channels.GetForumTopics(
+                    channel=peer, q="",
+                    offset_date=offset_date, offset_id=offset_id,
+                    offset_topic=offset_topic_id, limit=100,
+                )
+            )
+            if total_oficial is None:
+                total_oficial = getattr(res, "count", None)
+                print(f"Total oficial de topicos (Telegram): {total_oficial}")
+            novos = [t for t in res.topics if t.id not in vistos_ids]
+            for t in novos:
+                vistos_ids.add(t.id)
+                todos_topicos.append(t)
+            print(f"Pagina: {len(res.topics)} topicos, {len(novos)} novos, acumulado {len(todos_topicos)}")
+            if not res.topics or not novos:
+                break
+            if total_oficial and len(todos_topicos) >= total_oficial:
+                break
+            ultimo = res.topics[-1]
+            offset_topic_id = ultimo.id
+            offset_id = getattr(ultimo, "top_message", 0) or 0
+            data = getattr(ultimo, "date", 0) or 0
+            offset_date = int(data.timestamp()) if hasattr(data, "timestamp") else int(data)
         print(f"Topicos lidos do grupo: {len(todos_topicos)}")
 
         todos_topicos.sort(key=lambda x: getattr(x, 'id', 0))
