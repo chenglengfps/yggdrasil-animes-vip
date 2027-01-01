@@ -112,6 +112,7 @@ async def main():
             offset_date = getattr(ultimo, "date", 0)
 
         todos_topicos.sort(key=lambda x: getattr(x, 'id', 0))
+        print(f"Topicos no grupo: {len(todos_topicos)} | Catalogo antes: {len(memoria)}")
 
         vistos_slugs = {limpar_nome_para_slug(v["nome"]) for v in memoria.values()}
 
