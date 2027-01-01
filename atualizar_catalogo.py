@@ -116,38 +116,15 @@ async def main():
         print(f"Grupo encontrado: {chat_obj.title}")
         peer = await app.resolve_peer(chat_obj.id)
         
-        offset_date = 0
-        offset_id = 0
-        offset_topic_id = 0
-        limit = 100
+        # get_forum_topics pagina sozinho; a paginacao manual antiga
+        # parava em 201 de 493 topicos.
         todos_topicos = []
-
-        while True:
-            res = await app.invoke(
-                functions.channels.GetForumTopics(
-                    channel=peer,
-                    q="",
-                    offset_date=offset_date,
-                    offset_id=offset_id,
-                    offset_topic=offset_topic_id,
-                    limit=limit
-                )
-            )
-
-            if offset_topic_id == 0:
-                print(f"Total oficial de topicos (Telegram): {getattr(res, 'count', '?')}")
-            if not res.topics:
-                break
-
-            todos_topicos.extend(res.topics)
-
-            if len(res.topics) < limit:
-                break
-
-            ultimo = res.topics[-1]
-            offset_topic_id = ultimo.id
-            offset_id = getattr(ultimo, "top_message", 0)
-            offset_date = getattr(ultimo, "date", 0)
+        vistos_ids = set()
+        async for topic in app.get_forum_topics(chat_obj.id):
+            if topic.id not in vistos_ids:
+                vistos_ids.add(topic.id)
+                todos_topicos.append(topic)
+        print(f"Topicos lidos do grupo: {len(todos_topicos)}")
 
         todos_topicos.sort(key=lambda x: getattr(x, 'id', 0))
         print(f"Topicos no grupo: {len(todos_topicos)} | Catalogo antes: {len(memoria)}")
