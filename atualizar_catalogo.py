@@ -134,6 +134,8 @@ async def main():
                 )
             )
 
+            if offset_topic_id == 0:
+                print(f"Total oficial de topicos (Telegram): {getattr(res, 'count', '?')}")
             if not res.topics:
                 break
 
