@@ -122,34 +122,33 @@ async def main():
         todos_topicos.sort(key=lambda x: getattr(x, 'id', 0))
         print(f"Topicos no grupo: {len(todos_topicos)} | Catalogo antes: {len(memoria)}")
 
-        vistos_slugs = {limpar_nome_para_slug(v["nome"]) for v in memoria.values()}
-
+        # Catalogo reconstruido dos topicos atuais: quantidade e nome
+        # de todos, sem editar nome nenhum. Aviso so para id novo.
+        memoria_antiga = memoria
+        memoria = {}
+        ignorados = 0
         for topic in todos_topicos:
             nome_topico = getattr(topic, 'title', '').strip()
             topic_id = getattr(topic, 'id', None)
-
             if not nome_topico or not topic_id:
                 continue
-
             nome_limpo = emoji.replace_emoji(nome_topico, replace='').strip().lower()
             if any(termo in nome_limpo for termo in IGNORAR_TOPICOS):
+                ignorados += 1
                 continue
-
             slug = limpar_nome_para_slug(nome_topico)
-            str_id = str(topic_id)
-
-            if slug not in vistos_slugs and str_id not in memoria:
-                item = {
-                    "id": topic_id,
-                    "nome": nome_topico,
-                    "link_bot": f"https://t.me/{BOT_TARGET}?start={slug}",
-                    "link_direto": ""
-                }
-                memoria[str_id] = item
-                vistos_slugs.add(slug)
+            item = {
+                "id": topic_id,
+                "nome": nome_topico,
+                "link_bot": f"https://t.me/{BOT_TARGET}?start={slug}",
+                "link_direto": memoria_antiga.get(str(topic_id), {}).get("link_direto", "")
+            }
+            memoria[str(topic_id)] = item
+            if str(topic_id) not in memoria_antiga:
                 novos_animes.append(item)
+        print(f"Topicos ignorados (geral/chat/regras): {ignorados} | Catalogo: {len(memoria)} titulos")
 
-        if novos_animes:
+        if novos_animes or len(memoria) != len(memoria_antiga):
             print(f"✨ {len(novos_animes)} novo(s) anime(s) encontrado(s)!")
 
             with open(JSON_FILE, "w", encoding="utf-8") as f:
