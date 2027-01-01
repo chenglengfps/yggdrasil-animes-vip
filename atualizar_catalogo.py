@@ -155,6 +155,18 @@ async def main():
             t.edit_page(path=PATH_PAGINA, title="Lista de Animes", html_content=html, author_name="Yggdrasil VIP")
             print("🎉 Telegraph atualizado!")
 
+            if len(novos_animes) > 5:
+                # Muitos de uma vez (ex.: retorno apos pausa): um aviso so,
+                # para nao inundar o grupo com dezenas de mensagens.
+                nomes = "\n".join(f"📌 {a['nome']}" for a in novos_animes[:30])
+                extra = f"\n... e mais {len(novos_animes) - 30}" if len(novos_animes) > 30 else ""
+                await app.send_message(CHAT_ID, (
+                    f"🆕 **{len(novos_animes)} NOVOS ANIMES NO CATÁLOGO!**\n\n"
+                    f"{nomes}{extra}\n\n"
+                    f"📖 **Catálogo Completo:** https://telegra.ph/{PATH_PAGINA}"
+                ))
+                print(f"Aviso unico enviado ({len(novos_animes)} animes).")
+                novos_animes = []
             for a in novos_animes:
                 msg = (
                     f"🆕 **NOVO ANIME ADICIONADO AO CATÁLOGO!**\n\n"
