@@ -44,6 +44,42 @@ def limpar_nome_para_slug(texto):
     slug = re.sub(r'_+', '_', slug).strip('_')
     return slug
 
+async def verificar_lote_nomes(app, memoria, lote=30):
+    """Verifica um lote de nomes na AniList e avisa o dono nas Mensagens Salvas.
+
+    Nada e renomeado: sugestoes vao para o dono conferir e aprovar.
+    O resultado fica em item["verificacao"] na memoria do catalogo.
+    """
+    from verificar_nomes import verificar
+    pendentes = [i for i in sorted(memoria.values(), key=lambda x: x["nome"].lower())
+                 if "verificacao" not in i][:lote]
+    if not pendentes:
+        print("Nomes: todos ja verificados.")
+        return
+    sugestoes, nao = [], []
+    for item in pendentes:
+        resultado = await asyncio.to_thread(verificar, item["nome"])
+        item["verificacao"] = resultado
+        if resultado["status"] == "sugestao":
+            sugestoes.append((item["nome"], resultado["titulos"]))
+        elif resultado["status"] == "nao_encontrado":
+            nao.append(item["nome"])
+    with open(JSON_FILE, "w", encoding="utf-8") as f:
+        json.dump(memoria, f, ensure_ascii=False, indent=2)
+    restantes = sum(1 for i in memoria.values() if "verificacao" not in i)
+    print(f"Nomes verificados neste lote: {len(pendentes)} | sugestoes: {len(sugestoes)} | "
+          f"nao encontrados: {len(nao)} | restantes: {restantes}")
+    if sugestoes or nao:
+        linhas = [f"🔎 **Verificação de nomes do catálogo VIP** ({len(pendentes)} neste lote, {restantes} restantes)\n"]
+        for nome, t in sugestoes:
+            linhas.append(f"• **{nome}**\n  Romaji: {t.get('romaji') or '-'}\n"
+                          f"  Inglês: {t.get('english') or '-'}\n  Japonês: {t.get('native') or '-'}")
+        for nome in nao:
+            linhas.append(f"• **{nome}** — não encontrado na AniList")
+        linhas.append("\nNada foi renomeado. Confira e me diga o padrão que quer.")
+        await app.send_message("me", "\n".join(linhas)[:4000])
+
+
 async def main():
     print("🔎 Verificando credenciais carregadas...")
     print(f"-> API_ID: {API_ID}")
@@ -179,6 +215,7 @@ async def main():
                 print(f"📢 Aviso enviado no grupo: {a['nome']}")
         else:
             print("✅ Nenhum novo anime. Tudo atualizado!")
+        await verificar_lote_nomes(app, memoria)
 
 if __name__ == "__main__":
     asyncio.run(main())
